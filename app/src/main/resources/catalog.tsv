@@ -1,0 +1,1000 @@
+1	Press de banca plano con barra	Pecho	Tríceps, Deltoides anterior	Barra	Empuje horizontal	Principiante	press-banca
+2	Press de banca plano con barra (agarre ancho)	Pecho	Tríceps, Deltoides anterior	Barra	Empuje horizontal	Intermedio	
+3	Press de banca plano con barra (con pausa en el pecho)	Pecho	Tríceps, Deltoides anterior	Barra	Empuje horizontal	Intermedio	
+4	Press de banca plano con barra (tempo lento (3-1-1))	Pecho	Tríceps, Deltoides anterior	Barra	Empuje horizontal	Intermedio	
+5	Press de banca plano con barra (con pies elevados (Larsen))	Pecho	Tríceps, Deltoides anterior	Barra	Empuje horizontal	Avanzado	
+6	Press de banca plano en máquina Smith	Pecho	Tríceps, Deltoides anterior	Máquina Smith	Empuje horizontal	Principiante	press-banca-en-multipower
+7	Press de banca plano con barra suiza (agarre neutro)	Pecho	Tríceps, Deltoides anterior	Barra especial	Empuje horizontal	Intermedio	
+8	Press de banca inclinado (30°) con barra	Pecho	Deltoides anterior, Tríceps	Barra	Empuje horizontal	Principiante	press-banca-inclinado
+9	Press de banca inclinado (30°) con barra (agarre ancho)	Pecho	Deltoides anterior, Tríceps	Barra	Empuje horizontal	Intermedio	
+10	Press de banca inclinado (30°) con barra (con pausa en el pecho)	Pecho	Deltoides anterior, Tríceps	Barra	Empuje horizontal	Intermedio	
+11	Press de banca inclinado (30°) con barra (tempo lento (3-1-1))	Pecho	Deltoides anterior, Tríceps	Barra	Empuje horizontal	Intermedio	
+12	Press de banca inclinado (30°) con barra (con pies elevados (Larsen))	Pecho	Deltoides anterior, Tríceps	Barra	Empuje horizontal	Avanzado	
+13	Press de banca inclinado (30°) en máquina Smith	Pecho	Deltoides anterior, Tríceps	Máquina Smith	Empuje horizontal	Principiante	
+14	Press de banca inclinado (30°) con barra suiza (agarre neutro)	Pecho	Deltoides anterior, Tríceps	Barra especial	Empuje horizontal	Intermedio	
+15	Press de banca inclinado (45°) con barra	Pecho	Deltoides anterior, Tríceps	Barra	Empuje horizontal	Principiante	
+16	Press de banca inclinado (45°) con barra (agarre ancho)	Pecho	Deltoides anterior, Tríceps	Barra	Empuje horizontal	Intermedio	
+17	Press de banca inclinado (45°) con barra (con pausa en el pecho)	Pecho	Deltoides anterior, Tríceps	Barra	Empuje horizontal	Intermedio	
+18	Press de banca inclinado (45°) con barra (tempo lento (3-1-1))	Pecho	Deltoides anterior, Tríceps	Barra	Empuje horizontal	Intermedio	
+19	Press de banca inclinado (45°) con barra (con pies elevados (Larsen))	Pecho	Deltoides anterior, Tríceps	Barra	Empuje horizontal	Avanzado	
+20	Press de banca inclinado (45°) en máquina Smith	Pecho	Deltoides anterior, Tríceps	Máquina Smith	Empuje horizontal	Principiante	
+21	Press de banca inclinado (45°) con barra suiza (agarre neutro)	Pecho	Deltoides anterior, Tríceps	Barra especial	Empuje horizontal	Intermedio	
+22	Press de banca declinado con barra	Pecho	Tríceps, Deltoides anterior	Barra	Empuje horizontal	Principiante	press-banca-declinado
+23	Press de banca declinado con barra (agarre ancho)	Pecho	Tríceps, Deltoides anterior	Barra	Empuje horizontal	Intermedio	
+24	Press de banca declinado con barra (con pausa en el pecho)	Pecho	Tríceps, Deltoides anterior	Barra	Empuje horizontal	Intermedio	
+25	Press de banca declinado con barra (tempo lento (3-1-1))	Pecho	Tríceps, Deltoides anterior	Barra	Empuje horizontal	Intermedio	
+26	Press de banca declinado en máquina Smith	Pecho	Tríceps, Deltoides anterior	Máquina Smith	Empuje horizontal	Principiante	
+27	Press de banca declinado con barra suiza (agarre neutro)	Pecho	Tríceps, Deltoides anterior	Barra especial	Empuje horizontal	Intermedio	
+28	Press plano con mancuernas - agarre prono	Pecho	Tríceps, Deltoides anterior	Mancuernas	Empuje horizontal	Principiante	
+29	Press plano con mancuernas - agarre neutro	Pecho	Tríceps, Deltoides anterior	Mancuernas	Empuje horizontal	Principiante	
+30	Press plano con mancuernas - unilateral (a una mano)	Pecho	Tríceps, Deltoides anterior	Mancuernas	Empuje horizontal	Intermedio	
+31	Press plano con mancuernas - alterno	Pecho	Tríceps, Deltoides anterior	Mancuernas	Empuje horizontal	Intermedio	
+32	Press plano con mancuernas - con rotación (giro al subir)	Pecho	Tríceps, Deltoides anterior	Mancuernas	Empuje horizontal	Intermedio	
+33	Press plano con mancuernas - tipo Svend / Crush Press (juntando mancuernas)	Pecho	Tríceps, Deltoides anterior	Mancuernas	Empuje horizontal	Intermedio	
+34	Press inclinado con mancuernas - agarre prono	Pecho	Deltoides anterior, Tríceps	Mancuernas	Empuje horizontal	Principiante	
+35	Press inclinado con mancuernas - agarre neutro	Pecho	Deltoides anterior, Tríceps	Mancuernas	Empuje horizontal	Principiante	
+36	Press inclinado con mancuernas - unilateral (a una mano)	Pecho	Deltoides anterior, Tríceps	Mancuernas	Empuje horizontal	Intermedio	
+37	Press inclinado con mancuernas - alterno	Pecho	Deltoides anterior, Tríceps	Mancuernas	Empuje horizontal	Intermedio	
+38	Press inclinado con mancuernas - con rotación (giro al subir)	Pecho	Deltoides anterior, Tríceps	Mancuernas	Empuje horizontal	Intermedio	
+39	Press inclinado con mancuernas - tipo Svend / Crush Press (juntando mancuernas)	Pecho	Deltoides anterior, Tríceps	Mancuernas	Empuje horizontal	Intermedio	
+40	Press declinado con mancuernas - agarre prono	Pecho	Tríceps, Deltoides anterior	Mancuernas	Empuje horizontal	Principiante	
+41	Press declinado con mancuernas - agarre neutro	Pecho	Tríceps, Deltoides anterior	Mancuernas	Empuje horizontal	Principiante	
+42	Press declinado con mancuernas - unilateral (a una mano)	Pecho	Tríceps, Deltoides anterior	Mancuernas	Empuje horizontal	Intermedio	
+43	Press declinado con mancuernas - alterno	Pecho	Tríceps, Deltoides anterior	Mancuernas	Empuje horizontal	Intermedio	
+44	Press declinado con mancuernas - con rotación (giro al subir)	Pecho	Tríceps, Deltoides anterior	Mancuernas	Empuje horizontal	Intermedio	
+45	Press declinado con mancuernas - tipo Svend / Crush Press (juntando mancuernas)	Pecho	Tríceps, Deltoides anterior	Mancuernas	Empuje horizontal	Intermedio	
+46	Press en el suelo (Floor Press) con mancuernas - agarre prono	Pecho	Tríceps, Deltoides anterior	Mancuernas	Empuje horizontal	Principiante	
+47	Press en el suelo (Floor Press) con mancuernas - agarre neutro	Pecho	Tríceps, Deltoides anterior	Mancuernas	Empuje horizontal	Principiante	
+48	Press en el suelo (Floor Press) con mancuernas - unilateral (a una mano)	Pecho	Tríceps, Deltoides anterior	Mancuernas	Empuje horizontal	Intermedio	
+49	Press en el suelo (Floor Press) con mancuernas - alterno	Pecho	Tríceps, Deltoides anterior	Mancuernas	Empuje horizontal	Intermedio	
+50	Press en el suelo (Floor Press) con mancuernas - tipo Svend / Crush Press (juntando mancuernas)	Pecho	Tríceps, Deltoides anterior	Mancuernas	Empuje horizontal	Intermedio	
+51	Aperturas planas con mancuernas	Pecho	Deltoides anterior, Bíceps (estabilizador)	Mancuernas	Aducción horizontal	Principiante	aperturas-con-mancuernas
+52	Aperturas planas con mancuernas a una mano	Pecho	Deltoides anterior, Core	Mancuernas	Aducción horizontal	Intermedio	
+53	Press-apertura híbrido planas con mancuernas	Pecho	Deltoides anterior, Tríceps	Mancuernas	Empuje horizontal	Intermedio	
+54	Aperturas inclinadas con mancuernas	Pecho	Deltoides anterior, Bíceps (estabilizador)	Mancuernas	Aducción horizontal	Principiante	
+55	Aperturas inclinadas con mancuernas a una mano	Pecho	Deltoides anterior, Core	Mancuernas	Aducción horizontal	Intermedio	
+56	Press-apertura híbrido inclinadas con mancuernas	Pecho	Deltoides anterior, Tríceps	Mancuernas	Empuje horizontal	Intermedio	
+57	Aperturas declinadas con mancuernas	Pecho	Deltoides anterior, Bíceps (estabilizador)	Mancuernas	Aducción horizontal	Principiante	
+58	Aperturas declinadas con mancuernas a una mano	Pecho	Deltoides anterior, Core	Mancuernas	Aducción horizontal	Intermedio	
+59	Press-apertura híbrido declinadas con mancuernas	Pecho	Deltoides anterior, Tríceps	Mancuernas	Empuje horizontal	Intermedio	
+60	Aperturas en el suelo con mancuernas	Pecho	Deltoides anterior, Bíceps (estabilizador)	Mancuernas	Aducción horizontal	Principiante	
+61	Cruce de poleas altas (de pie)	Pecho	Deltoides anterior, Serrato anterior	Polea	Aducción horizontal	Principiante	
+62	Cruce de poleas altas (de pie a una mano)	Pecho	Deltoides anterior, Serrato anterior	Polea	Aducción horizontal	Intermedio	
+63	Cruce de poleas altas (sentado en banco)	Pecho	Deltoides anterior, Serrato anterior	Polea	Aducción horizontal	Intermedio	
+64	Cruce de poleas altas (inclinado en banco)	Pecho	Deltoides anterior, Serrato anterior	Polea	Aducción horizontal	Intermedio	
+65	Cruce de poleas altas (de rodillas)	Pecho	Deltoides anterior, Serrato anterior	Polea	Aducción horizontal	Intermedio	
+66	Cruce de poleas medias (de pie)	Pecho	Deltoides anterior, Bíceps	Polea	Aducción horizontal	Principiante	
+67	Cruce de poleas medias (de pie a una mano)	Pecho	Deltoides anterior, Bíceps	Polea	Aducción horizontal	Intermedio	
+68	Cruce de poleas medias (sentado en banco)	Pecho	Deltoides anterior, Bíceps	Polea	Aducción horizontal	Intermedio	
+69	Cruce de poleas medias (inclinado en banco)	Pecho	Deltoides anterior, Bíceps	Polea	Aducción horizontal	Intermedio	
+70	Cruce de poleas medias (de rodillas)	Pecho	Deltoides anterior, Bíceps	Polea	Aducción horizontal	Intermedio	
+71	Cruce de poleas bajas (de pie)	Pecho	Deltoides anterior, Pectoral superior	Polea	Aducción horizontal	Principiante	
+72	Cruce de poleas bajas (de pie a una mano)	Pecho	Deltoides anterior, Pectoral superior	Polea	Aducción horizontal	Intermedio	
+73	Cruce de poleas bajas (sentado en banco)	Pecho	Deltoides anterior, Pectoral superior	Polea	Aducción horizontal	Intermedio	
+74	Cruce de poleas bajas (inclinado en banco)	Pecho	Deltoides anterior, Pectoral superior	Polea	Aducción horizontal	Intermedio	
+75	Cruce de poleas bajas (de rodillas)	Pecho	Deltoides anterior, Pectoral superior	Polea	Aducción horizontal	Intermedio	
+76	Press de pecho en máquina sentada (agarre horizontal)	Pecho	Deltoides anterior, Tríceps	Máquina	Empuje horizontal	Principiante	
+77	Press de pecho en máquina sentada (agarre neutro)	Pecho	Deltoides anterior, Tríceps	Máquina	Empuje horizontal	Principiante	
+78	Press de pecho en máquina convergente (Hammer Strength)	Pecho	Deltoides anterior, Tríceps	Máquina	Empuje horizontal	Principiante	
+79	Press de pecho en máquina convergente unilateral	Pecho	Deltoides anterior, Tríceps	Máquina	Empuje horizontal	Intermedio	
+80	Press inclinado en máquina de placas (Hammer)	Pecho	Deltoides anterior, Tríceps	Máquina	Empuje horizontal	Principiante	
+81	Press inclinado en máquina de placas unilateral	Pecho	Deltoides anterior, Tríceps	Máquina	Empuje horizontal	Intermedio	
+82	Press declinado en máquina de placas	Pecho	Deltoides anterior, Tríceps	Máquina	Empuje horizontal	Principiante	
+83	Press declinado en máquina de placas unilateral	Pecho	Deltoides anterior, Tríceps	Máquina	Empuje horizontal	Intermedio	
+84	Contractor de pecho en máquina (Pec Deck)	Pecho	Deltoides anterior, Tríceps	Máquina	Aducción horizontal	Principiante	contractora-pec-deck
+85	Contractor de pecho en máquina (Pec Deck) unilateral	Pecho	Deltoides anterior, Tríceps	Máquina	Aducción horizontal	Intermedio	
+86	Aperturas en máquina con almohadillas (Butterfly)	Pecho	Deltoides anterior, Tríceps	Máquina	Aducción horizontal	Principiante	
+87	Press de pecho en polea de pie (bilateral)	Pecho	Deltoides anterior, Tríceps	Polea	Empuje horizontal	Intermedio	
+88	Press de pecho en polea de pie (unilateral)	Pecho	Deltoides anterior, Tríceps	Polea	Empuje horizontal	Intermedio	
+89	Press de pecho en polea sentado en banco plano	Pecho	Deltoides anterior, Tríceps	Polea	Empuje horizontal	Intermedio	
+90	Press de pecho en polea en banco inclinado	Pecho	Deltoides anterior, Tríceps	Polea	Empuje horizontal	Intermedio	
+91	Press Svend de pie con disco	Pecho	Deltoides anterior, Tríceps	Disco	Aducción horizontal	Principiante	
+92	Press Landmine de pecho de rodillas (a dos manos)	Pecho	Deltoides anterior, Tríceps	Barra	Empuje horizontal	Intermedio	
+93	Press Landmine de pecho de pie (unilateral)	Pecho	Deltoides anterior, Tríceps	Barra	Empuje horizontal	Intermedio	
+94	Pull-over con mancuerna en banco (enfoque pecho)	Pecho	Deltoides anterior, Tríceps	Mancuernas	Extensión de hombro	Intermedio	
+95	Pull-over con barra Z en banco (enfoque pecho)	Pecho	Deltoides anterior, Tríceps	Barra	Extensión de hombro	Intermedio	
+96	Flexiones estándar	Pecho	Tríceps, Deltoides anterior, Core	Peso corporal	Empuje horizontal	Principiante	flexiones
+97	Flexiones inclinadas (manos en banco)	Pecho	Tríceps, Deltoides anterior, Core	Peso corporal	Empuje horizontal	Principiante	
+98	Flexiones declinadas (pies elevados)	Pecho	Tríceps, Deltoides anterior, Core	Peso corporal	Empuje horizontal	Intermedio	
+99	Flexiones con agarre ancho	Pecho	Tríceps, Deltoides anterior, Core	Peso corporal	Empuje horizontal	Principiante	
+100	Flexiones arquero (Archer Push-ups)	Pecho	Tríceps, Deltoides anterior, Core	Peso corporal	Empuje horizontal	Avanzado	
+101	Flexiones pliométricas (con palmada)	Pecho	Tríceps, Deltoides anterior, Core	Peso corporal	Empuje horizontal	Avanzado	
+102	Flexiones con déficit (sobre bloques o mancuernas)	Pecho	Tríceps, Deltoides anterior, Core	Peso corporal	Empuje horizontal	Intermedio	
+103	Flexiones con lastre (disco o chaleco)	Pecho	Tríceps, Deltoides anterior, Core	Peso corporal	Empuje horizontal	Avanzado	
+104	Flexiones con banda elástica en espalda	Pecho	Tríceps, Deltoides anterior, Core	Bandas elásticas	Empuje horizontal	Intermedio	
+105	Flexiones en anillas de gimnasia	Pecho	Tríceps, Deltoides anterior, Core	Anillas / TRX	Empuje horizontal	Avanzado	
+106	Aperturas en anillas de gimnasia	Pecho	Tríceps, Deltoides anterior, Core	Anillas / TRX	Empuje horizontal	Avanzado	
+107	Flexiones en suspensión (TRX)	Pecho	Tríceps, Deltoides anterior, Core	Anillas / TRX	Empuje horizontal	Intermedio	
+108	Aperturas en suspensión (TRX)	Pecho	Tríceps, Deltoides anterior, Core	Anillas / TRX	Empuje horizontal	Intermedio	
+109	Flexiones a una mano	Pecho	Tríceps, Deltoides anterior, Core	Peso corporal	Empuje horizontal	Avanzado	
+110	Flexiones hindúes	Pecho	Tríceps, Deltoides anterior, Core	Peso corporal	Empuje horizontal	Intermedio	
+111	Flexiones con desplazamiento lateral	Pecho	Tríceps, Deltoides anterior, Core	Peso corporal	Empuje horizontal	Intermedio	
+112	Fondos en paralelas (torso inclinado para pecho)	Pecho	Tríceps, Deltoides anterior, Core	Peso corporal	Empuje horizontal	Intermedio	
+113	Fondos en paralelas con lastre (cinturón)	Pecho	Tríceps, Deltoides anterior, Core	Peso corporal	Empuje horizontal	Avanzado	
+114	Fondos en máquina asistida (enfoque pecho)	Pecho	Tríceps, Deltoides anterior, Core	Máquina	Empuje horizontal	Principiante	fondos-asistidos
+115	Fondos en anillas (enfoque pecho)	Pecho	Tríceps, Deltoides anterior, Core	Anillas / TRX	Empuje horizontal	Avanzado	fondos-en-anillas
+116	Press en el suelo con kettlebells (bilateral)	Pecho	Tríceps, Deltoides anterior, Core	Kettlebell	Empuje horizontal	Intermedio	
+117	Press en el suelo con kettlebell (unilateral)	Pecho	Tríceps, Deltoides anterior, Core	Kettlebell	Empuje horizontal	Intermedio	
+118	Press en banco plano con kettlebells	Pecho	Tríceps, Deltoides anterior, Core	Kettlebell	Empuje horizontal	Intermedio	
+119	Press inclinado con kettlebells	Pecho	Tríceps, Deltoides anterior, Core	Kettlebell	Empuje horizontal	Intermedio	
+120	Cruce de pecho con banda elástica anclada	Pecho	Tríceps, Deltoides anterior, Core	Bandas elásticas	Empuje horizontal	Principiante	
+121	Dominadas pronas (agarre ancho)	Espalda	Bíceps, Deltoides posterior, Antebrazos	Peso corporal	Tirón vertical	Intermedio	
+122	Dominadas pronas (agarre ancho) asistidas en máquina	Espalda	Bíceps, Deltoides posterior, Antebrazos	Máquina	Tirón vertical	Principiante	
+123	Dominadas pronas (agarre ancho) asistidas con banda elástica	Espalda	Bíceps, Deltoides posterior, Antebrazos	Bandas elásticas	Tirón vertical	Principiante	
+124	Dominadas pronas (agarre ancho) con lastre	Espalda	Bíceps, Deltoides posterior, Antebrazos	Peso corporal	Tirón vertical	Avanzado	
+125	Dominadas pronas (agarre medio)	Espalda	Bíceps, Deltoides posterior, Antebrazos	Peso corporal	Tirón vertical	Intermedio	dominadas
+126	Dominadas pronas (agarre medio) asistidas en máquina	Espalda	Bíceps, Deltoides posterior, Antebrazos	Máquina	Tirón vertical	Principiante	dominadas-asistidas
+127	Dominadas pronas (agarre medio) asistidas con banda elástica	Espalda	Bíceps, Deltoides posterior, Antebrazos	Bandas elásticas	Tirón vertical	Principiante	
+128	Dominadas pronas (agarre medio) con lastre	Espalda	Bíceps, Deltoides posterior, Antebrazos	Peso corporal	Tirón vertical	Avanzado	
+129	Dominadas supinas (Chin-ups)	Espalda	Bíceps, Deltoides posterior, Antebrazos	Peso corporal	Tirón vertical	Intermedio	dominadas-supinas
+130	Dominadas supinas (Chin-ups) asistidas en máquina	Espalda	Bíceps, Deltoides posterior, Antebrazos	Máquina	Tirón vertical	Principiante	
+131	Dominadas supinas (Chin-ups) asistidas con banda elástica	Espalda	Bíceps, Deltoides posterior, Antebrazos	Bandas elásticas	Tirón vertical	Principiante	
+132	Dominadas supinas (Chin-ups) con lastre	Espalda	Bíceps, Deltoides posterior, Antebrazos	Peso corporal	Tirón vertical	Avanzado	
+133	Dominadas neutras (agarre ancho)	Espalda	Bíceps, Deltoides posterior, Antebrazos	Peso corporal	Tirón vertical	Intermedio	
+134	Dominadas neutras (agarre ancho) asistidas en máquina	Espalda	Bíceps, Deltoides posterior, Antebrazos	Máquina	Tirón vertical	Principiante	
+135	Dominadas neutras (agarre ancho) asistidas con banda elástica	Espalda	Bíceps, Deltoides posterior, Antebrazos	Bandas elásticas	Tirón vertical	Principiante	
+136	Dominadas neutras (agarre ancho) con lastre	Espalda	Bíceps, Deltoides posterior, Antebrazos	Peso corporal	Tirón vertical	Avanzado	
+137	Dominadas neutras (agarre estrecho)	Espalda	Bíceps, Deltoides posterior, Antebrazos	Peso corporal	Tirón vertical	Intermedio	
+138	Dominadas neutras (agarre estrecho) asistidas en máquina	Espalda	Bíceps, Deltoides posterior, Antebrazos	Máquina	Tirón vertical	Principiante	
+139	Dominadas neutras (agarre estrecho) asistidas con banda elástica	Espalda	Bíceps, Deltoides posterior, Antebrazos	Bandas elásticas	Tirón vertical	Principiante	
+140	Dominadas neutras (agarre estrecho) con lastre	Espalda	Bíceps, Deltoides posterior, Antebrazos	Peso corporal	Tirón vertical	Avanzado	
+141	Dominadas comando (agarre alterno)	Espalda	Bíceps, Deltoides posterior, Antebrazos	Peso corporal	Tirón vertical	Intermedio	
+142	Dominadas escapulares	Espalda	Trapecio inferior, Romboides	Peso corporal	Tirón vertical	Principiante	
+143	Dominadas pecho a la barra (Chest-to-Bar)	Espalda	Bíceps, Deltoides posterior	Peso corporal	Tirón vertical	Avanzado	
+144	Dominadas arquero	Espalda	Bíceps, Core, Antebrazos	Peso corporal	Tirón vertical	Avanzado	
+145	Dominadas en anillas de gimnasia	Espalda	Bíceps, Core, Antebrazos	Anillas / TRX	Tirón vertical	Avanzado	
+146	Jalón al pecho en polea alta - agarre ancho prono	Espalda	Bíceps, Romboides, Deltoides posterior	Polea	Tirón vertical	Principiante	jalon-al-pecho
+147	Jalón al pecho en polea alta - agarre medio prono	Espalda	Bíceps, Romboides, Deltoides posterior	Polea	Tirón vertical	Principiante	
+148	Jalón al pecho en polea alta - agarre estrecho supino	Espalda	Bíceps, Romboides, Deltoides posterior	Polea	Tirón vertical	Principiante	jalon-agarre-estrecho
+149	Jalón al pecho en polea alta - agarre neutro con triángulo (V-bar)	Espalda	Bíceps, Romboides, Deltoides posterior	Polea	Tirón vertical	Principiante	
+150	Jalón al pecho en polea alta - agarre neutro ancho (barra MAG)	Espalda	Bíceps, Romboides, Deltoides posterior	Polea	Tirón vertical	Principiante	
+151	Jalón al pecho en polea alta - unilateral (a una mano) sentado	Espalda	Bíceps, Romboides, Deltoides posterior	Polea	Tirón vertical	Intermedio	
+152	Jalón al pecho en polea alta - unilateral de rodillas (enfoque dorsal)	Espalda	Bíceps, Romboides, Deltoides posterior	Polea	Tirón vertical	Intermedio	
+153	Jalón al pecho en polea alta - con cuerda	Espalda	Bíceps, Romboides, Deltoides posterior	Polea	Tirón vertical	Principiante	
+154	Jalón al pecho en polea alta - tras nuca (movilidad avanzada)	Espalda	Bíceps, Romboides, Deltoides posterior	Polea	Tirón vertical	Avanzado	
+155	Pull-over en polea alta con barra recta (brazos estirados)	Espalda	Tríceps (cabeza larga), Core, Serrato	Polea	Extensión de hombro	Principiante	
+156	Pull-over en polea alta con cuerda	Espalda	Tríceps (cabeza larga), Core, Serrato	Polea	Extensión de hombro	Principiante	
+157	Pull-over en polea alta unilateral (a una mano)	Espalda	Tríceps (cabeza larga), Core, Serrato	Polea	Extensión de hombro	Intermedio	
+158	Pull-over en polea alta de rodillas	Espalda	Tríceps (cabeza larga), Core, Serrato	Polea	Extensión de hombro	Intermedio	
+159	Pull-over en máquina Nautilus	Espalda	Tríceps (cabeza larga), Core, Serrato	Máquina	Extensión de hombro	Principiante	
+160	Pull-over con banda elástica	Espalda	Tríceps (cabeza larga), Core, Serrato	Bandas elásticas	Extensión de hombro	Principiante	
+161	Remo con barra inclinado (agarre prono)	Espalda	Romboides, Trapecio medio, Bíceps, Lumbares	Barra	Tirón horizontal	Intermedio	remo-con-barra
+162	Remo con barra inclinado (agarre supino / Yates)	Espalda	Romboides, Trapecio medio, Bíceps, Lumbares	Barra	Tirón horizontal	Intermedio	
+163	Remo Pendlay con barra (desde el suelo)	Espalda	Romboides, Trapecio medio, Bíceps, Lumbares	Barra	Tirón horizontal	Intermedio	remo-pendlay
+164	Remo con barra en máquina Smith	Espalda	Romboides, Trapecio medio, Bíceps, Lumbares	Máquina Smith	Tirón horizontal	Principiante	
+165	Remo con barra apoyado en banco inclinado (Seal Row)	Espalda	Romboides, Trapecio medio, Bíceps, Lumbares	Barra	Tirón horizontal	Intermedio	
+166	Remo en barra T libre (Landmine) con triángulo	Espalda	Romboides, Trapecio medio, Bíceps, Lumbares	Barra	Tirón horizontal	Intermedio	remo-en-t
+167	Remo en barra T libre (Landmine) agarre ancho	Espalda	Romboides, Trapecio medio, Bíceps, Lumbares	Barra	Tirón horizontal	Intermedio	
+168	Remo Meadows (unilateral en Landmine)	Espalda	Romboides, Trapecio medio, Bíceps, Lumbares	Barra	Tirón horizontal	Avanzado	
+169	Remo en barra T con apoyo al pecho en máquina (agarre prono)	Espalda	Romboides, Trapecio medio, Bíceps, Lumbares	Máquina	Tirón horizontal	Principiante	
+170	Remo en barra T con apoyo al pecho en máquina (agarre neutro)	Espalda	Romboides, Trapecio medio, Bíceps, Lumbares	Máquina	Tirón horizontal	Principiante	
+171	Remo con barra hexagonal (Trap Bar Row)	Espalda	Romboides, Trapecio medio, Bíceps, Lumbares	Barra especial	Tirón horizontal	Intermedio	
+172	Remo con mancuerna a una mano apoyado en banco	Espalda	Bíceps, Romboides, Deltoides posterior	Mancuernas	Tirón horizontal	Principiante	remo-con-mancuerna-a-una-mano
+173	Remo Kroc (remo unilateral pesado con mancuerna)	Espalda	Bíceps, Romboides, Deltoides posterior	Mancuernas	Tirón horizontal	Avanzado	
+174	Remo con mancuernas inclinado bilateral (agarre neutro)	Espalda	Bíceps, Romboides, Deltoides posterior	Mancuernas	Tirón horizontal	Intermedio	
+175	Remo con mancuernas inclinado bilateral (agarre prono)	Espalda	Bíceps, Romboides, Deltoides posterior	Mancuernas	Tirón horizontal	Intermedio	
+176	Remo con mancuernas apoyado en banco inclinado (pecho apoyado)	Espalda	Bíceps, Romboides, Deltoides posterior	Mancuernas	Tirón horizontal	Principiante	
+177	Remo con mancuernas en banco inclinado (agarre prono para espalda alta)	Espalda	Bíceps, Romboides, Deltoides posterior	Mancuernas	Tirón horizontal	Principiante	
+178	Remo renegado (Renegade Row) con mancuernas	Espalda	Bíceps, Romboides, Deltoides posterior	Mancuernas	Tirón horizontal	Avanzado	
+179	Remo gorila (Gorilla Row) con kettlebells	Espalda	Bíceps, Romboides, Deltoides posterior	Kettlebell	Tirón horizontal	Intermedio	
+180	Remo con kettlebell a una mano	Espalda	Bíceps, Romboides, Deltoides posterior	Kettlebell	Tirón horizontal	Principiante	
+181	Remo doble con kettlebells inclinado	Espalda	Bíceps, Romboides, Deltoides posterior	Kettlebell	Tirón horizontal	Intermedio	
+182	Remo renegado con kettlebells	Espalda	Bíceps, Romboides, Deltoides posterior	Kettlebell	Tirón horizontal	Avanzado	
+183	Remo Seal Row con mancuernas	Espalda	Bíceps, Romboides, Deltoides posterior	Mancuernas	Tirón horizontal	Intermedio	
+184	Remo en polea baja - agarre estrecho neutro (Gironda)	Espalda	Romboides, Trapecio, Bíceps	Polea	Tirón horizontal	Principiante	
+185	Remo en polea baja - agarre ancho prono (espalda alta)	Espalda	Romboides, Trapecio, Bíceps	Polea	Tirón horizontal	Principiante	
+186	Remo en polea baja - agarre medio supino	Espalda	Romboides, Trapecio, Bíceps	Polea	Tirón horizontal	Principiante	
+187	Remo en polea baja - con cuerda al pecho	Espalda	Romboides, Trapecio, Bíceps	Polea	Tirón horizontal	Principiante	
+188	Remo en polea baja - con cuerda al cuello (espalda alta)	Espalda	Romboides, Trapecio, Bíceps	Polea	Tirón horizontal	Principiante	
+189	Remo en polea baja - unilateral sentado	Espalda	Romboides, Trapecio, Bíceps	Polea	Tirón horizontal	Intermedio	
+190	Remo en polea baja - unilateral de pie (enfoque dorsal)	Espalda	Romboides, Trapecio, Bíceps	Polea	Tirón horizontal	Intermedio	
+191	Remo en polea baja - unilateral de rodillas	Espalda	Romboides, Trapecio, Bíceps	Polea	Tirón horizontal	Intermedio	
+192	Remo en polea baja - sentado en banco inclinado (apoyo al pecho)	Espalda	Romboides, Trapecio, Bíceps	Polea	Tirón horizontal	Principiante	
+193	Remo en polea alta sentado (High Row)	Espalda	Dorsal ancho, Romboides, Bíceps	Polea	Tirón horizontal	Principiante	
+194	Remo en polea alta unilateral de rodillas	Espalda	Dorsal ancho, Romboides, Bíceps	Polea	Tirón horizontal	Principiante	
+195	Remo cruzado en polea doble (enfoque dorsal)	Espalda	Dorsal ancho, Romboides, Bíceps	Polea	Tirón horizontal	Principiante	
+196	Remo sentado con banda elástica	Espalda	Dorsal ancho, Romboides, Bíceps	Bandas elásticas	Tirón horizontal	Principiante	
+197	Remo en máquina con apoyo al pecho (agarre neutro)	Espalda	Bíceps, Romboides, Deltoides posterior	Máquina	Tirón horizontal	Principiante	remo-en-maquina
+198	Remo en máquina con apoyo al pecho (agarre prono)	Espalda	Bíceps, Romboides, Deltoides posterior	Máquina	Tirón horizontal	Principiante	
+199	Remo en máquina con apoyo al pecho (unilateral)	Espalda	Bíceps, Romboides, Deltoides posterior	Máquina	Tirón horizontal	Intermedio	
+200	Remo bajo en máquina Hammer Strength (bilateral)	Espalda	Bíceps, Romboides, Deltoides posterior	Máquina	Tirón horizontal	Principiante	
+201	Remo bajo en máquina Hammer Strength (unilateral)	Espalda	Bíceps, Romboides, Deltoides posterior	Máquina	Tirón horizontal	Intermedio	
+202	Remo alto en máquina Hammer Strength (High Row bilateral)	Espalda	Bíceps, Romboides, Deltoides posterior	Máquina	Tirón horizontal	Principiante	
+203	Remo alto en máquina Hammer Strength (High Row unilateral)	Espalda	Bíceps, Romboides, Deltoides posterior	Máquina	Tirón horizontal	Intermedio	
+204	Remo Dorian en máquina de placas (DY Row)	Espalda	Bíceps, Romboides, Deltoides posterior	Máquina	Tirón horizontal	Principiante	
+205	Remo Dorian en máquina de placas (unilateral)	Espalda	Bíceps, Romboides, Deltoides posterior	Máquina	Tirón horizontal	Intermedio	
+206	Jalón en máquina convergente (Hammer Pulldown bilateral)	Espalda	Bíceps, Romboides, Deltoides posterior	Máquina	Tirón vertical	Principiante	
+207	Jalón en máquina convergente (Hammer Pulldown unilateral)	Espalda	Bíceps, Romboides, Deltoides posterior	Máquina	Tirón vertical	Intermedio	
+208	Remo invertido en barra (Australian Pull-up)	Espalda	Bíceps, Romboides, Deltoides posterior	Peso corporal	Tirón horizontal	Principiante	remo-invertido
+209	Remo invertido con pies elevados	Espalda	Bíceps, Romboides, Deltoides posterior	Peso corporal	Tirón horizontal	Principiante	
+210	Remo invertido en suspensión (TRX)	Espalda	Bíceps, Romboides, Deltoides posterior	Anillas / TRX	Tirón horizontal	Principiante	remo-en-trx
+211	Remo invertido en anillas de gimnasia	Espalda	Bíceps, Romboides, Deltoides posterior	Anillas / TRX	Tirón horizontal	Principiante	
+212	Remo invertido unilateral en TRX	Espalda	Bíceps, Romboides, Deltoides posterior	Anillas / TRX	Tirón horizontal	Intermedio	
+213	Peso muerto convencional con barra	Espalda	Isquiotibiales, Glúteos, Cuádriceps, Antebrazos	Barra	Bisagra de cadera	Intermedio	peso-muerto
+214	Peso muerto con déficit con barra	Espalda	Isquiotibiales, Glúteos, Cuádriceps	Barra	Bisagra de cadera	Avanzado	
+215	Peso muerto parcial desde soportes (Rack Pull)	Espalda	Trapecio, Glúteos, Antebrazos	Barra	Bisagra de cadera	Intermedio	
+216	Peso muerto con barra hexagonal (Trap Bar)	Espalda	Cuádriceps, Glúteos, Trapecio	Barra especial	Bisagra de cadera	Principiante	
+217	Peso muerto snatch grip (agarre de arrancada)	Espalda	Trapecio, Isquiotibiales, Glúteos	Barra	Bisagra de cadera	Avanzado	
+218	Encogimientos de hombros con barra (Shrugs)	Espalda	Antebrazos, Espalda alta	Barra	Elevación escapular	Principiante	encogimientos-con-barra
+219	Encogimientos de hombros tras espalda con barra	Espalda	Antebrazos, Romboides	Barra	Elevación escapular	Intermedio	
+220	Encogimientos de hombros con mancuernas	Espalda	Antebrazos	Mancuernas	Elevación escapular	Principiante	encogimientos-con-mancuernas
+221	Encogimientos de hombros en banco inclinado con mancuernas	Espalda	Romboides, Deltoides posterior	Mancuernas	Retracción escapular	Intermedio	
+222	Encogimientos de hombros en máquina Smith	Espalda	Antebrazos	Máquina Smith	Elevación escapular	Principiante	
+223	Encogimientos de hombros en polea baja	Espalda	Antebrazos	Polea	Elevación escapular	Principiante	
+224	Encogimientos de hombros en máquina de trapecio	Espalda	Antebrazos	Máquina	Elevación escapular	Principiante	
+225	Encogimientos de hombros con barra hexagonal	Espalda	Antebrazos	Barra especial	Elevación escapular	Principiante	
+226	Encogimientos de hombros con kettlebells	Espalda	Antebrazos	Kettlebell	Elevación escapular	Principiante	
+227	Hiperextensiones lumbares en banco a 45°	Espalda	Glúteos, Isquiotibiales	Peso corporal	Extensión lumbar	Principiante	hiperextensiones
+228	Hiperextensiones lumbares en banco a 45° con disco	Espalda	Glúteos, Isquiotibiales	Disco	Extensión lumbar	Intermedio	
+229	Hiperextensiones lumbares en banco a 45° con barra	Espalda	Glúteos, Isquiotibiales	Barra	Extensión lumbar	Avanzado	
+230	Hiperextensiones lumbares en banco horizontal (GHD)	Espalda	Glúteos, Isquiotibiales	Peso corporal	Extensión lumbar	Intermedio	
+231	Extensión lumbar en máquina sentada	Espalda	Glúteos	Máquina	Extensión lumbar	Principiante	
+232	Superman en el suelo (extensión lumbar)	Espalda	Glúteos, Deltoides posterior	Peso corporal	Extensión lumbar	Principiante	
+233	Kelso Shrugs en banco inclinado con mancuernas	Espalda	Trapecio medio, Romboides	Mancuernas	Retracción escapular	Intermedio	
+234	Kelso Shrugs en máquina de remo	Espalda	Trapecio medio, Romboides	Máquina	Retracción escapular	Intermedio	
+235	Retracciones escapulares en polea baja	Espalda	Romboides, Trapecio medio	Polea	Retracción escapular	Principiante	
+236	Jalón de cara a la frente (Face Pull enfoque trapecio)	Espalda	Deltoides posterior, Romboides	Polea	Tirón horizontal	Principiante	
+237	Press militar de pie con barra (Overhead Press)	Hombros	Tríceps, Core, Trapecio superior	Barra	Empuje vertical	Intermedio	press-militar
+238	Press militar sentado con barra	Hombros	Tríceps, Trapecio superior	Barra	Empuje vertical	Intermedio	
+239	Push Press con barra (con impulso de piernas)	Hombros	Tríceps, Cuádriceps, Core	Barra	Empuje vertical	Avanzado	
+240	Press tras nuca sentado con barra	Hombros	Tríceps, Trapecio	Barra	Empuje vertical	Avanzado	
+241	Press Z con barra (sentado en el suelo sin respaldo)	Hombros	Tríceps, Core	Barra	Empuje vertical	Avanzado	
+242	Press de hombros en máquina Smith sentado	Hombros	Tríceps, Deltoides anterior	Máquina Smith	Empuje vertical	Principiante	
+243	Press de hombros en máquina Smith de pie	Hombros	Tríceps, Core	Máquina Smith	Empuje vertical	Intermedio	
+244	Press Landmine de pie unilateral	Hombros	Tríceps, Serrato anterior, Core	Barra	Empuje vertical	Intermedio	
+245	Press Landmine de rodillas unilateral	Hombros	Tríceps, Core	Barra	Empuje vertical	Intermedio	
+246	Press Landmine de pie bilateral	Hombros	Tríceps, Pectoral superior	Barra	Empuje vertical	Principiante	
+247	Press de hombros sentado con mancuernas	Hombros	Tríceps, Trapecio superior	Mancuernas	Empuje vertical	Principiante	
+248	Press de hombros de pie con mancuernas	Hombros	Tríceps, Core	Mancuernas	Empuje vertical	Intermedio	
+249	Press de hombros sentado con mancuernas (agarre neutro)	Hombros	Tríceps, Deltoides anterior	Mancuernas	Empuje vertical	Principiante	
+250	Press de hombros unilateral de pie con mancuerna	Hombros	Tríceps, Oblicuos, Core	Mancuernas	Empuje vertical	Intermedio	
+251	Press de hombros alterno sentado con mancuernas	Hombros	Tríceps, Core	Mancuernas	Empuje vertical	Intermedio	
+252	Press Arnold sentado con mancuernas	Hombros	Tríceps, Deltoides lateral y anterior	Mancuernas	Empuje vertical	Intermedio	press-arnold
+253	Press Arnold de pie con mancuernas	Hombros	Tríceps, Core	Mancuernas	Empuje vertical	Intermedio	
+254	Press Arnold unilateral con mancuerna	Hombros	Tríceps, Core	Mancuernas	Empuje vertical	Intermedio	
+255	Press Z con mancuernas	Hombros	Tríceps, Core	Mancuernas	Empuje vertical	Avanzado	
+256	Press de hombros en máquina convergente (agarre prono)	Hombros	Tríceps	Máquina	Empuje vertical	Principiante	
+257	Press de hombros en máquina convergente (agarre neutro)	Hombros	Tríceps	Máquina	Empuje vertical	Principiante	
+258	Press de hombros en máquina Hammer Strength unilateral	Hombros	Tríceps	Máquina	Empuje vertical	Intermedio	
+259	Press de hombros en máquina selectorizada	Hombros	Tríceps	Máquina	Empuje vertical	Principiante	press-de-hombro-en-maquina
+260	Press de hombros en polea baja de pie	Hombros	Tríceps, Core	Polea	Empuje vertical	Intermedio	
+261	Press de hombros con kettlebell unilateral (de pie)	Hombros	Tríceps, Core, Antebrazos	Kettlebell	Empuje vertical	Intermedio	
+262	Press de hombros doble con kettlebells	Hombros	Tríceps, Core	Kettlebell	Empuje vertical	Intermedio	
+263	Press Bottoms-Up con kettlebell (base arriba)	Hombros	Antebrazos, Manguito rotador, Core	Kettlebell	Empuje vertical	Avanzado	
+264	Press de hombros con banda elástica de pie	Hombros	Tríceps, Core	Bandas elásticas	Empuje vertical	Principiante	
+265	Flexiones en pica (Pike Push-ups)	Hombros	Tríceps, Pectoral superior	Peso corporal	Empuje vertical	Intermedio	
+266	Flexiones en pica con pies elevados	Hombros	Tríceps, Trapecio	Peso corporal	Empuje vertical	Avanzado	
+267	Flexiones haciendo el pino asistidas en pared (HSPU)	Hombros	Tríceps, Trapecio, Core	Peso corporal	Empuje vertical	Avanzado	
+268	Elevaciones laterales de pie con mancuernas	Hombros	Trapecio superior	Mancuernas	Abducción de hombro	Principiante	elevaciones-laterales
+269	Elevaciones laterales sentado con mancuernas	Hombros	Trapecio superior	Mancuernas	Abducción de hombro	Principiante	
+270	Elevaciones laterales inclinado en banco (pecho apoyado)	Hombros	Deltoides posterior, Trapecio	Mancuernas	Abducción de hombro	Intermedio	
+271	Elevaciones laterales inclinado lateralmente sujetando columna	Hombros	Deltoides lateral	Mancuernas	Abducción de hombro	Intermedio	
+272	Elevaciones laterales tumbado de lado en banco inclinado (Egyptian/Lu)	Hombros	Manguito rotador	Mancuernas	Abducción de hombro	Intermedio	
+273	Elevaciones laterales estilo Lu (rango completo sobre la cabeza)	Hombros	Trapecio superior, Serrato	Mancuernas	Abducción de hombro	Intermedio	
+274	Elevaciones laterales en plano escapular (Scaption)	Hombros	Supraespinoso, Trapecio	Mancuernas	Abducción de hombro	Principiante	
+275	Elevaciones laterales parciales pesadas con mancuernas	Hombros	Trapecio superior	Mancuernas	Abducción de hombro	Avanzado	
+276	Elevaciones laterales en polea baja unilateral (por delante)	Hombros	Trapecio superior	Polea	Abducción de hombro	Principiante	elevaciones-laterales-en-polea
+277	Elevaciones laterales en polea baja unilateral (por detrás)	Hombros	Trapecio superior	Polea	Abducción de hombro	Intermedio	
+278	Elevaciones laterales en polea a la altura de la muñeca (con tobillera/muñequera)	Hombros	Deltoides lateral	Polea	Abducción de hombro	Intermedio	
+279	Elevaciones laterales cruzadas en polea doble (bilateral)	Hombros	Trapecio superior	Polea	Abducción de hombro	Intermedio	
+280	Elevaciones laterales en máquina sentada	Hombros	Trapecio superior	Máquina	Abducción de hombro	Principiante	
+281	Elevaciones laterales en máquina de pie	Hombros	Trapecio superior	Máquina	Abducción de hombro	Principiante	
+282	Elevaciones laterales en máquina unilateral	Hombros	Trapecio superior	Máquina	Abducción de hombro	Intermedio	
+283	Elevaciones laterales con discos	Hombros	Antebrazos, Trapecio	Disco	Abducción de hombro	Principiante	
+284	Elevaciones laterales con kettlebells	Hombros	Antebrazos	Kettlebell	Abducción de hombro	Intermedio	
+285	Elevaciones laterales con banda elástica (bilateral)	Hombros	Trapecio superior	Bandas elásticas	Abducción de hombro	Principiante	
+286	Elevaciones laterales con banda elástica (unilateral)	Hombros	Trapecio superior	Bandas elásticas	Abducción de hombro	Principiante	
+287	Elevaciones Y (Y-Raises) en banco inclinado con mancuernas	Hombros	Trapecio inferior, Deltoides posterior	Mancuernas	Abducción de hombro	Intermedio	
+288	Elevaciones Y en suspensión (TRX)	Hombros	Trapecio, Core	Anillas / TRX	Abducción de hombro	Intermedio	
+289	Elevaciones Y en polea baja	Hombros	Trapecio inferior	Polea	Abducción de hombro	Intermedio	
+290	Elevaciones frontales alternas con mancuernas (agarre prono)	Hombros	Pectoral superior	Mancuernas	Flexión de hombro	Principiante	
+291	Elevaciones frontales con mancuernas (agarre martillo/neutro)	Hombros	Pectoral superior, Bíceps	Mancuernas	Flexión de hombro	Principiante	
+292	Elevaciones frontales bilaterales con mancuernas	Hombros	Pectoral superior, Core	Mancuernas	Flexión de hombro	Principiante	elevaciones-frontales
+293	Elevaciones frontales sentado en banco inclinado con mancuernas	Hombros	Pectoral superior	Mancuernas	Flexión de hombro	Intermedio	
+294	Elevaciones frontales con disco (volante)	Hombros	Pectoral superior, Antebrazos	Disco	Flexión de hombro	Principiante	
+295	Elevaciones frontales con barra recta	Hombros	Pectoral superior	Barra	Flexión de hombro	Principiante	
+296	Elevaciones frontales con barra Z	Hombros	Pectoral superior	Barra	Flexión de hombro	Principiante	
+297	Elevaciones frontales en polea baja con cuerda	Hombros	Pectoral superior	Polea	Flexión de hombro	Principiante	
+298	Elevaciones frontales en polea baja con barra recta	Hombros	Pectoral superior	Polea	Flexión de hombro	Principiante	
+299	Elevaciones frontales en polea baja unilateral	Hombros	Pectoral superior, Core	Polea	Flexión de hombro	Intermedio	
+300	Elevaciones frontales con kettlebell (a dos manos)	Hombros	Core, Pectoral superior	Kettlebell	Flexión de hombro	Principiante	
+301	Elevaciones frontales con banda elástica	Hombros	Pectoral superior	Bandas elásticas	Flexión de hombro	Principiante	
+302	Elevación frontal + giro (Bus Drivers) con disco	Hombros	Deltoides lateral, Antebrazos	Disco	Flexión de hombro	Intermedio	
+303	Pájaros (elevaciones posteriores) inclinado con mancuernas	Hombros	Romboides, Trapecio medio	Mancuernas	Abducción horizontal	Principiante	pajaros-con-mancuernas
+304	Pájaros sentado inclinado con mancuernas	Hombros	Romboides, Trapecio medio	Mancuernas	Abducción horizontal	Principiante	
+305	Pájaros tumbado boca abajo en banco inclinado con mancuernas	Hombros	Romboides, Trapecio medio	Mancuernas	Abducción horizontal	Principiante	
+306	Pájaros unilateral apoyado en banco con mancuerna	Hombros	Romboides	Mancuernas	Abducción horizontal	Intermedio	
+307	Pájaros en máquina inversa (Reverse Pec Deck - agarre neutro)	Hombros	Romboides, Trapecio medio	Máquina	Abducción horizontal	Principiante	contractora-inversa
+308	Pájaros en máquina inversa (Reverse Pec Deck - agarre prono)	Hombros	Romboides, Trapecio medio	Máquina	Abducción horizontal	Principiante	
+309	Pájaros en máquina inversa unilateral	Hombros	Romboides	Máquina	Abducción horizontal	Intermedio	
+310	Cruces inversos en polea alta (bilateral)	Hombros	Trapecio medio, Romboides	Polea	Abducción horizontal	Intermedio	
+311	Cruces inversos en polea media (bilateral)	Hombros	Trapecio medio, Romboides	Polea	Abducción horizontal	Intermedio	
+312	Cruces inversos en polea unilateral	Hombros	Romboides	Polea	Abducción horizontal	Intermedio	
+313	Pájaros en polea baja inclinado	Hombros	Romboides, Trapecio	Polea	Abducción horizontal	Intermedio	
+314	Face Pull en polea alta con cuerda (de pie)	Hombros	Trapecio medio, Manguito rotador, Romboides	Polea	Tirón horizontal	Principiante	face-pull
+315	Face Pull en polea alta de rodillas	Hombros	Trapecio medio, Manguito rotador	Polea	Tirón horizontal	Principiante	
+316	Face Pull sentado en polea	Hombros	Trapecio medio, Manguito rotador	Polea	Tirón horizontal	Principiante	
+317	Face Pull con banda elástica	Hombros	Trapecio medio, Manguito rotador	Bandas elásticas	Tirón horizontal	Principiante	
+318	Face Pull en suspensión (TRX)	Hombros	Trapecio, Romboides, Bíceps	Anillas / TRX	Tirón horizontal	Intermedio	
+319	Band Pull-Aparts (aperturas con banda elástica)	Hombros	Romboides, Trapecio medio	Bandas elásticas	Abducción horizontal	Principiante	
+320	Remo al cuello (High Pull) en polea con cuerda	Hombros	Trapecio, Romboides	Polea	Tirón horizontal	Intermedio	
+321	Remo posterior con mancuernas en banco inclinado (codos abiertos)	Hombros	Romboides, Trapecio medio	Mancuernas	Tirón horizontal	Intermedio	
+322	Remo posterior con barra (codos a 90°)	Hombros	Romboides, Trapecio	Barra	Tirón horizontal	Intermedio	
+323	Remo al mentón con barra recta (agarre ancho)	Hombros	Trapecio superior, Bíceps	Barra	Tirón vertical	Intermedio	
+324	Remo al mentón con barra Z	Hombros	Trapecio superior, Bíceps	Barra	Tirón vertical	Intermedio	
+325	Remo al mentón con mancuernas	Hombros	Trapecio superior, Bíceps	Mancuernas	Tirón vertical	Principiante	
+326	Remo al mentón en polea baja con cuerda	Hombros	Trapecio superior, Bíceps	Polea	Tirón vertical	Principiante	
+327	Remo al mentón en polea baja con barra recta	Hombros	Trapecio superior	Polea	Tirón vertical	Principiante	
+328	Remo al mentón en máquina Smith	Hombros	Trapecio superior	Máquina Smith	Tirón vertical	Principiante	
+329	Remo al mentón con kettlebell	Hombros	Trapecio superior, Antebrazos	Kettlebell	Tirón vertical	Principiante	
+330	Remo al mentón con banda elástica	Hombros	Trapecio superior	Bandas elásticas	Tirón vertical	Principiante	
+331	Rotación externa de hombro en polea (codo pegado)	Hombros	Infraespinoso, Redondo menor	Polea	Rotación externa	Principiante	
+332	Rotación externa de hombro a 90° en polea	Hombros	Infraespinoso, Deltoides posterior	Polea	Rotación externa	Intermedio	
+333	Rotación externa de hombro tumbado de lado con mancuerna	Hombros	Infraespinoso, Redondo menor	Mancuernas	Rotación externa	Principiante	
+334	Rotación externa de hombro con banda elástica	Hombros	Infraespinoso, Redondo menor	Bandas elásticas	Rotación externa	Principiante	
+335	Rotación interna de hombro en polea	Hombros	Subescapular, Pectoral mayor	Polea	Rotación interna	Principiante	
+336	Rotación cubana (Cuban Press) con mancuernas	Hombros	Manguito rotador, Trapecio	Mancuernas	Rotación externa	Intermedio	
+337	Halo con kettlebell alrededor de la cabeza	Hombros	Core, Trapecio, Manguito rotador	Kettlebell	Estabilidad de hombro	Principiante	
+338	Halo con disco alrededor de la cabeza	Hombros	Core, Trapecio	Disco	Estabilidad de hombro	Principiante	
+339	Elevaciones W (W-Raises) en banco inclinado con mancuernas	Hombros	Manguito rotador, Romboides	Mancuernas	Rotación externa	Principiante	
+340	Elevaciones T (T-Raises) en banco inclinado con mancuernas	Hombros	Romboides, Trapecio medio	Mancuernas	Abducción horizontal	Principiante	
+341	Elevaciones I-Y-T en banco inclinado con mancuernas	Hombros	Trapecio, Romboides, Manguito rotador	Mancuernas	Estabilidad escapular	Intermedio	
+342	Deslizamientos en pared (Wall Slides)	Hombros	Serrato anterior, Trapecio inferior	Peso corporal	Movilidad / Estabilidad	Principiante	
+343	Press de hombro en suspensión (TRX T-Deltoid Fly)	Hombros	Romboides, Core	Anillas / TRX	Abducción horizontal	Intermedio	
+344	Círculos de hombros con mancuernas ligeras (Around the World)	Hombros	Trapecio, Pectoral superior	Mancuernas	Abducción de hombro	Principiante	
+345	Clean and Press con mancuernas	Hombros	Trapecio, Cuádriceps, Core	Mancuernas	Empuje vertical	Avanzado	
+346	Clean and Press con kettlebell unilateral	Hombros	Glúteos, Core, Antebrazos	Kettlebell	Empuje vertical	Avanzado	
+347	Press Bradford con barra	Hombros	Tríceps, Deltoides anterior y lateral	Barra	Empuje vertical	Avanzado	
+348	Press de hombros en máquina de palanca invertida	Hombros	Tríceps, Trapecio	Máquina	Empuje vertical	Intermedio	
+349	Elevación lateral con brazo estirado en TRX	Hombros	Core, Trapecio	Anillas / TRX	Abducción de hombro	Intermedio	
+350	Remo al cuello en máquina Smith	Hombros	Trapecio superior	Máquina Smith	Tirón vertical	Intermedio	
+351	Press de hombros con barra suiza (agarre neutro)	Hombros	Tríceps, Deltoides anterior	Barra especial	Empuje vertical	Intermedio	
+352	Curl de bíceps con barra recta (agarre medio)	Bíceps	Braquial, Braquiorradial, Antebrazos	Barra	Flexión de codo	Principiante	curl-con-barra
+353	Curl de bíceps con barra recta (agarre ancho)	Bíceps	Braquial, Antebrazos	Barra	Flexión de codo	Principiante	
+354	Curl de bíceps con barra recta (agarre estrecho)	Bíceps	Braquial, Antebrazos	Barra	Flexión de codo	Principiante	
+355	Curl de bíceps con barra Z (agarre ancho)	Bíceps	Braquial, Braquiorradial	Barra	Flexión de codo	Principiante	
+356	Curl de bíceps con barra Z (agarre estrecho)	Bíceps	Braquial, Braquiorradial	Barra	Flexión de codo	Principiante	
+357	Curl estricto contra la pared con barra recta	Bíceps	Braquial, Antebrazos	Barra	Flexión de codo	Intermedio	
+358	Curl estricto contra la pared con barra Z	Bíceps	Braquial, Antebrazos	Barra	Flexión de codo	Intermedio	
+359	Curl Drag (arrastre pegado al cuerpo) con barra	Bíceps	Deltoides posterior, Braquial	Barra	Flexión de codo	Intermedio	
+360	Curl Drag en máquina Smith	Bíceps	Braquial, Antebrazos	Máquina Smith	Flexión de codo	Intermedio	
+361	Curl 21s con barra Z	Bíceps	Braquial, Antebrazos	Barra	Flexión de codo	Intermedio	
+362	Curl 21s con barra recta	Bíceps	Braquial, Antebrazos	Barra	Flexión de codo	Intermedio	
+363	Curl predicador (banco Scott) con barra Z	Bíceps	Braquial	Barra	Flexión de codo	Principiante	
+364	Curl predicador (banco Scott) con barra recta	Bíceps	Braquial	Barra	Flexión de codo	Intermedio	
+365	Curl araña (Spider Curl) con barra Z	Bíceps	Braquial	Barra	Flexión de codo	Intermedio	
+366	Curl araña (Spider Curl) con barra recta	Bíceps	Braquial	Barra	Flexión de codo	Intermedio	
+367	Curl de bíceps sentado (media repetición) con barra	Bíceps	Braquial, Antebrazos	Barra	Flexión de codo	Intermedio	
+368	Curl con barra suiza (agarre neutro/martillo)	Bíceps	Braquial, Braquiorradial	Barra especial	Flexión de codo	Principiante	
+369	Curl con barra gruesa (Fat Bar / Fat Gripz)	Bíceps	Antebrazos, Braquiorradial	Barra especial	Flexión de codo	Avanzado	
+370	Curl alterno de pie con mancuernas (con supinación)	Bíceps	Braquial, Antebrazos	Mancuernas	Flexión de codo	Principiante	
+371	Curl simultáneo de pie con mancuernas	Bíceps	Braquial, Antebrazos	Mancuernas	Flexión de codo	Principiante	curl-con-mancuernas
+372	Curl alterno sentado con mancuernas	Bíceps	Braquial, Antebrazos	Mancuernas	Flexión de codo	Principiante	
+373	Curl simultáneo sentado con mancuernas	Bíceps	Braquial, Antebrazos	Mancuernas	Flexión de codo	Principiante	
+374	Curl inclinado en banco a 45° con mancuernas	Bíceps	Braquial, Deltoides anterior	Mancuernas	Flexión de codo	Intermedio	curl-inclinado
+375	Curl inclinado en banco a 60° con mancuernas	Bíceps	Braquial	Mancuernas	Flexión de codo	Intermedio	
+376	Curl inclinado alterno con mancuernas	Bíceps	Braquial	Mancuernas	Flexión de codo	Intermedio	
+377	Curl martillo de pie con mancuernas (simultáneo)	Bíceps	Braquiorradial, Braquial	Mancuernas	Flexión de codo	Principiante	curl-martillo
+378	Curl martillo alterno con mancuernas	Bíceps	Braquiorradial, Braquial	Mancuernas	Flexión de codo	Principiante	
+379	Curl martillo cruzado al pecho (Pinwheel Curl)	Bíceps	Braquiorradial, Braquial	Mancuernas	Flexión de codo	Principiante	
+380	Curl martillo sentado en banco inclinado	Bíceps	Braquiorradial, Braquial	Mancuernas	Flexión de codo	Intermedio	
+381	Curl martillo en banco Scott (unilateral)	Bíceps	Braquial, Braquiorradial	Mancuernas	Flexión de codo	Intermedio	
+382	Curl concentrado sentado con mancuerna	Bíceps	Braquial	Mancuernas	Flexión de codo	Principiante	
+383	Curl concentrado de pie inclinado con mancuerna	Bíceps	Braquial	Mancuernas	Flexión de codo	Intermedio	
+384	Curl Zottman con mancuernas (supino al subir, prono al bajar)	Bíceps	Braquiorradial, Antebrazos, Braquial	Mancuernas	Flexión de codo	Intermedio	
+385	Curl predicador (banco Scott) unilateral con mancuerna	Bíceps	Braquial	Mancuernas	Flexión de codo	Principiante	
+386	Curl predicador bilateral con mancuernas	Bíceps	Braquial	Mancuernas	Flexión de codo	Principiante	
+387	Curl predicador invertido (apoyo en lado vertical del banco)	Bíceps	Braquial	Mancuernas	Flexión de codo	Intermedio	
+388	Curl araña (Spider Curl) con mancuernas (supino)	Bíceps	Braquial	Mancuernas	Flexión de codo	Intermedio	
+389	Curl araña (Spider Curl) con mancuernas (martillo)	Bíceps	Braquiorradial, Braquial	Mancuernas	Flexión de codo	Intermedio	
+390	Curl Drag con mancuernas	Bíceps	Braquial	Mancuernas	Flexión de codo	Intermedio	
+391	Curl mesero (Waiter Curl) con mancuerna	Bíceps	Braquial, Antebrazos	Mancuernas	Flexión de codo	Intermedio	
+392	Curl de bíceps isométrico alterno (uno mantiene a 90°)	Bíceps	Braquial, Antebrazos	Mancuernas	Flexión de codo	Intermedio	
+393	Curl de bíceps tumbado boca arriba en banco con mancuernas	Bíceps	Braquial	Mancuernas	Flexión de codo	Intermedio	
+394	Curl de bíceps en polea baja con barra recta	Bíceps	Braquial, Antebrazos	Polea	Flexión de codo	Principiante	curl-en-polea
+395	Curl de bíceps en polea baja con barra Z	Bíceps	Braquial, Antebrazos	Polea	Flexión de codo	Principiante	
+396	Curl martillo en polea baja con cuerda	Bíceps	Braquiorradial, Braquial	Polea	Flexión de codo	Principiante	
+397	Curl de bíceps en polea baja unilateral (de frente)	Bíceps	Braquial	Polea	Flexión de codo	Principiante	
+398	Curl bayesiano en polea baja (de espaldas, unilateral)	Bíceps	Braquial, Deltoides anterior	Polea	Flexión de codo	Intermedio	
+399	Curl bayesiano en polea baja (bilateral)	Bíceps	Braquial	Polea	Flexión de codo	Intermedio	
+400	Curl en polea alta doble (pose de doble bíceps)	Bíceps	Braquial	Polea	Flexión de codo	Intermedio	
+401	Curl en polea alta unilateral (hacia la frente)	Bíceps	Braquial	Polea	Flexión de codo	Intermedio	
+402	Curl predicador en polea baja con barra Z	Bíceps	Braquial	Polea	Flexión de codo	Intermedio	
+403	Curl predicador en polea baja unilateral	Bíceps	Braquial	Polea	Flexión de codo	Intermedio	
+404	Curl araña en polea baja con barra	Bíceps	Braquial	Polea	Flexión de codo	Intermedio	
+405	Curl Drag en polea baja con barra recta	Bíceps	Braquial	Polea	Flexión de codo	Intermedio	
+406	Curl tumbado boca arriba en polea baja	Bíceps	Braquial	Polea	Flexión de codo	Intermedio	
+407	Curl de rodillas en polea alta con barra	Bíceps	Braquial	Polea	Flexión de codo	Intermedio	
+408	Curl inclinado en banco con poleas bajas	Bíceps	Braquial	Polea	Flexión de codo	Intermedio	
+409	Curl de bíceps en máquina predicador (selectorizada)	Bíceps	Braquial	Máquina	Flexión de codo	Principiante	curl-predicador
+410	Curl de bíceps en máquina predicador unilateral	Bíceps	Braquial	Máquina	Flexión de codo	Principiante	
+411	Curl de bíceps en máquina de placas (Hammer Strength)	Bíceps	Braquial	Máquina	Flexión de codo	Principiante	
+412	Curl de bíceps en máquina sentada (brazos al costado)	Bíceps	Braquial	Máquina	Flexión de codo	Principiante	
+413	Curl de bíceps en suspensión (TRX bilateral)	Bíceps	Core, Braquial	Anillas / TRX	Flexión de codo	Intermedio	
+414	Curl de bíceps en suspensión (TRX unilateral)	Bíceps	Core, Braquial	Anillas / TRX	Flexión de codo	Avanzado	
+415	Curl de bíceps en anillas de gimnasia	Bíceps	Core, Antebrazos	Anillas / TRX	Flexión de codo	Avanzado	
+416	Curl pelícano (Pelican Curl) en anillas	Bíceps	Deltoides anterior, Core	Anillas / TRX	Flexión de codo	Avanzado	
+417	Dominadas supinas agarre cerrado (enfoque bíceps)	Bíceps	Dorsal ancho, Antebrazos	Peso corporal	Flexión de codo	Intermedio	
+418	Dominadas supinas isométricas a 90° (enfoque bíceps)	Bíceps	Dorsal ancho, Antebrazos	Peso corporal	Flexión de codo	Avanzado	
+419	Remo invertido supino (enfoque bíceps)	Bíceps	Espalda alta, Antebrazos	Peso corporal	Flexión de codo	Principiante	
+420	Curl de bíceps con banda elástica de pie (bilateral)	Bíceps	Braquial	Bandas elásticas	Flexión de codo	Principiante	
+421	Curl de bíceps con banda elástica unilateral	Bíceps	Braquial	Bandas elásticas	Flexión de codo	Principiante	
+422	Curl martillo con banda elástica	Bíceps	Braquiorradial, Braquial	Bandas elásticas	Flexión de codo	Principiante	
+423	Curl de bíceps con disco (agarre lateral)	Bíceps	Antebrazos, Braquial	Disco	Flexión de codo	Principiante	
+424	Curl con kettlebell por los cuernos (a dos manos)	Bíceps	Antebrazos, Braquial	Kettlebell	Flexión de codo	Principiante	
+425	Curl con kettlebell unilateral	Bíceps	Antebrazos, Braquial	Kettlebell	Flexión de codo	Intermedio	
+426	Curl martillo con kettlebell (agarre en bola)	Bíceps	Antebrazos, Braquiorradial	Kettlebell	Flexión de codo	Intermedio	
+427	Curl Bottoms-Up con kettlebell	Bíceps	Antebrazos, Agarre	Kettlebell	Flexión de codo	Avanzado	
+428	Curl de bíceps en polea media (brazo paralelo al suelo)	Bíceps	Braquial	Polea	Flexión de codo	Intermedio	
+429	Curl con toalla en polea baja (enfoque bíceps y agarre)	Bíceps	Antebrazos, Braquiorradial	Polea	Flexión de codo	Intermedio	
+430	Curl en banco Scott con banda elástica	Bíceps	Braquial	Bandas elásticas	Flexión de codo	Principiante	
+431	Curl de bíceps con mancuernas sentado inclinado (agarre neutro a supino)	Bíceps	Braquial	Mancuernas	Flexión de codo	Intermedio	
+432	Curl de bíceps en polea baja sentado en el suelo	Bíceps	Braquial	Polea	Flexión de codo	Principiante	
+433	Curl de bíceps con barra Z en banco inclinado (pecho apoyado)	Bíceps	Braquial	Barra	Flexión de codo	Intermedio	
+434	Curl con mancuerna en agarre descentrado (pulgar pegado al disco)	Bíceps	Braquial, Supinador	Mancuernas	Flexión de codo	Intermedio	
+435	Curl de bíceps en máquina asistida (dominada supina corta)	Bíceps	Dorsal ancho	Máquina	Flexión de codo	Principiante	
+436	Curl de bíceps isométrico con barra (sostener a 90°)	Bíceps	Antebrazos, Braquial	Barra	Flexión de codo	Intermedio	
+437	Press de banca agarre cerrado con barra	Tríceps	Pecho, Deltoides anterior	Barra	Empuje horizontal	Intermedio	press-banca-agarre-cerrado
+438	Press de banca agarre cerrado en máquina Smith	Tríceps	Pecho, Deltoides anterior	Máquina Smith	Empuje horizontal	Principiante	
+439	Press de banca agarre cerrado inclinado con barra	Tríceps	Pectoral superior, Deltoides anterior	Barra	Empuje horizontal	Intermedio	
+440	Press de banca agarre cerrado declinado con barra	Tríceps	Pecho, Deltoides anterior	Barra	Empuje horizontal	Intermedio	
+441	Floor Press agarre cerrado con barra	Tríceps	Pecho, Deltoides anterior	Barra	Empuje horizontal	Intermedio	
+442	JM Press con barra	Tríceps	Deltoides anterior, Pecho	Barra	Extensión de codo	Avanzado	
+443	JM Press en máquina Smith	Tríceps	Deltoides anterior	Máquina Smith	Extensión de codo	Intermedio	
+444	Press francés (Rompecráneos) en banco plano con barra Z	Tríceps	Ancóneo, Antebrazos	Barra	Extensión de codo	Intermedio	press-frances
+445	Press francés en banco plano con barra recta	Tríceps	Ancóneo	Barra	Extensión de codo	Intermedio	
+446	Press francés en banco inclinado con barra Z	Tríceps	Ancóneo	Barra	Extensión de codo	Intermedio	
+447	Press francés en banco declinado con barra Z	Tríceps	Ancóneo	Barra	Extensión de codo	Intermedio	
+448	Press francés con barra suiza (agarre neutro)	Tríceps	Ancóneo	Barra especial	Extensión de codo	Intermedio	
+449	Extensión de tríceps tras nuca sentado con barra Z	Tríceps	Core	Barra	Extensión de codo	Intermedio	
+450	Extensión de tríceps tras nuca de pie con barra Z	Tríceps	Core	Barra	Extensión de codo	Intermedio	
+451	Press francés con mancuernas en banco plano (agarre neutro)	Tríceps	Ancóneo	Mancuernas	Extensión de codo	Principiante	
+452	Press francés con mancuernas en banco inclinado	Tríceps	Ancóneo	Mancuernas	Extensión de codo	Intermedio	
+453	Press francés con mancuernas en banco declinado	Tríceps	Ancóneo	Mancuernas	Extensión de codo	Intermedio	
+454	Press francés unilateral con mancuerna (cruzado al hombro)	Tríceps	Ancóneo	Mancuernas	Extensión de codo	Intermedio	
+455	Press francés en el suelo con mancuernas	Tríceps	Ancóneo	Mancuernas	Extensión de codo	Principiante	
+456	Tate Press en banco plano con mancuernas	Tríceps	Deltoides anterior	Mancuernas	Extensión de codo	Intermedio	
+457	Tate Press en banco inclinado con mancuernas	Tríceps	Deltoides anterior	Mancuernas	Extensión de codo	Intermedio	
+458	Extensión de tríceps tras nuca con una mancuerna a dos manos (sentado)	Tríceps	Core	Mancuernas	Extensión de codo	Principiante	
+459	Extensión de tríceps tras nuca con una mancuerna a dos manos (de pie)	Tríceps	Core	Mancuernas	Extensión de codo	Principiante	
+460	Extensión de tríceps tras nuca unilateral con mancuerna (sentado)	Tríceps	Core	Mancuernas	Extensión de codo	Intermedio	
+461	Extensión de tríceps tras nuca unilateral con mancuerna (de pie)	Tríceps	Core	Mancuernas	Extensión de codo	Intermedio	
+462	Extensión de tríceps tras nuca con dos mancuernas	Tríceps	Core	Mancuernas	Extensión de codo	Intermedio	
+463	Patada de tríceps (Kickback) unilateral con mancuerna en banco	Tríceps	Deltoides posterior	Mancuernas	Extensión de codo	Principiante	
+464	Patada de tríceps bilateral inclinado con mancuernas	Tríceps	Deltoides posterior	Mancuernas	Extensión de codo	Principiante	patada-de-triceps
+465	Patada de tríceps en banco inclinado (pecho apoyado)	Tríceps	Deltoides posterior	Mancuernas	Extensión de codo	Principiante	
+466	Press cerrado con mancuernas (juntas) en banco plano	Tríceps	Pecho, Deltoides anterior	Mancuernas	Empuje horizontal	Principiante	
+467	Press cerrado con mancuernas en banco inclinado	Tríceps	Pectoral superior	Mancuernas	Empuje horizontal	Principiante	
+468	Extensión de tríceps en polea alta con cuerda	Tríceps	Ancóneo	Polea	Extensión de codo	Principiante	extension-de-triceps-en-polea
+469	Extensión de tríceps en polea alta con barra recta (prono)	Tríceps	Ancóneo	Polea	Extensión de codo	Principiante	
+470	Extensión de tríceps en polea alta con barra recta (supino/invertido)	Tríceps	Antebrazos	Polea	Extensión de codo	Intermedio	
+471	Extensión de tríceps en polea alta con barra en V	Tríceps	Ancóneo	Polea	Extensión de codo	Principiante	
+472	Extensión de tríceps en polea alta con barra Z	Tríceps	Ancóneo	Polea	Extensión de codo	Principiante	
+473	Extensión de tríceps en polea alta unilateral (agarre prono)	Tríceps	Ancóneo	Polea	Extensión de codo	Principiante	
+474	Extensión de tríceps en polea alta unilateral (agarre supino)	Tríceps	Antebrazos	Polea	Extensión de codo	Intermedio	
+475	Extensión de tríceps en polea alta unilateral (agarre neutro sin accesorio)	Tríceps	Ancóneo	Polea	Extensión de codo	Intermedio	
+476	Extensión de tríceps en polea alta de rodillas con cuerda	Tríceps	Core	Polea	Extensión de codo	Intermedio	
+477	Extensión de tríceps cruzada en polea alta (bilateral sin accesorio)	Tríceps	Deltoides posterior	Polea	Extensión de codo	Intermedio	
+478	Extensión de tríceps cruzada en polea alta (unilateral)	Tríceps	Deltoides posterior	Polea	Extensión de codo	Intermedio	
+479	Extensión de tríceps tras nuca en polea baja con cuerda (de pie)	Tríceps	Core	Polea	Extensión de codo	Intermedio	extension-sobre-la-cabeza-en-polea
+480	Extensión de tríceps tras nuca en polea media con cuerda	Tríceps	Core	Polea	Extensión de codo	Intermedio	
+481	Extensión de tríceps tras nuca en polea alta inclinado (Katana/Overhead)	Tríceps	Core	Polea	Extensión de codo	Intermedio	
+482	Extensión de tríceps tras nuca unilateral en polea baja	Tríceps	Core	Polea	Extensión de codo	Intermedio	
+483	Extensión Katana de tríceps en polea doble (brazos sobre cabeza)	Tríceps	Core	Polea	Extensión de codo	Intermedio	
+484	Patada de tríceps en polea baja unilateral	Tríceps	Deltoides posterior	Polea	Extensión de codo	Principiante	
+485	Patada de tríceps en polea media unilateral	Tríceps	Deltoides posterior	Polea	Extensión de codo	Principiante	
+486	Press francés en banco plano con polea baja (barra Z)	Tríceps	Ancóneo	Polea	Extensión de codo	Intermedio	
+487	Press francés en banco plano con polea baja (cuerda)	Tríceps	Ancóneo	Polea	Extensión de codo	Intermedio	
+488	Press francés en banco inclinado con polea baja	Tríceps	Ancóneo	Polea	Extensión de codo	Intermedio	
+489	Extensión de tríceps sentado en máquina (Triceps Extension)	Tríceps	Ancóneo	Máquina	Extensión de codo	Principiante	
+490	Extensión de tríceps sentado en máquina unilateral	Tríceps	Ancóneo	Máquina	Extensión de codo	Principiante	
+491	Fondos en máquina sentada (Dip Machine bilateral)	Tríceps	Pecho, Deltoides anterior	Máquina	Empuje vertical	Principiante	
+492	Fondos en máquina sentada (Dip Machine unilateral)	Tríceps	Deltoides anterior	Máquina	Empuje vertical	Intermedio	
+493	Fondos en máquina asistida (torso vertical para tríceps)	Tríceps	Deltoides anterior, Pecho	Máquina	Empuje vertical	Principiante	
+494	Fondos en paralelas (torso vertical para tríceps)	Tríceps	Deltoides anterior, Pecho	Peso corporal	Empuje vertical	Intermedio	
+495	Fondos en paralelas con lastre (enfoque tríceps)	Tríceps	Deltoides anterior, Pecho	Peso corporal	Empuje vertical	Avanzado	
+496	Fondos en barra recta (Straight Bar Dips)	Tríceps	Pecho, Core	Peso corporal	Empuje vertical	Avanzado	
+497	Fondos entre bancos (Bench Dips)	Tríceps	Deltoides anterior	Peso corporal	Empuje vertical	Principiante	
+498	Fondos entre bancos con disco sobre muslos	Tríceps	Deltoides anterior	Disco	Empuje vertical	Intermedio	
+499	Fondos en anillas (torso vertical)	Tríceps	Deltoides anterior, Core	Anillas / TRX	Empuje vertical	Avanzado	
+500	Flexiones diamante (manos juntas)	Tríceps	Pecho, Deltoides anterior	Peso corporal	Empuje horizontal	Intermedio	
+501	Flexiones estrechas (codos pegados al cuerpo)	Tríceps	Pecho, Deltoides anterior	Peso corporal	Empuje horizontal	Principiante	
+502	Extensiones de tríceps con peso corporal en barra (Bodyweight Skullcrusher)	Tríceps	Core	Peso corporal	Extensión de codo	Intermedio	
+503	Extensiones de tríceps en suspensión (TRX)	Tríceps	Core	Anillas / TRX	Extensión de codo	Intermedio	
+504	Extensiones de tríceps en anillas de gimnasia	Tríceps	Core	Anillas / TRX	Extensión de codo	Avanzado	
+505	Flexiones tigre (Tiger Bend Push-ups)	Tríceps	Deltoides anterior, Core	Peso corporal	Extensión de codo	Avanzado	
+506	Extensión de tríceps en el suelo (Sphinx Push-ups)	Tríceps	Core, Deltoides anterior	Peso corporal	Extensión de codo	Intermedio	
+507	Extensión de tríceps tras nuca con disco	Tríceps	Core	Disco	Extensión de codo	Principiante	
+508	Extensión de tríceps tras nuca con kettlebell (a dos manos)	Tríceps	Core	Kettlebell	Extensión de codo	Principiante	
+509	Press francés con kettlebell en banco	Tríceps	Antebrazos	Kettlebell	Extensión de codo	Intermedio	
+510	Extensión de tríceps con banda elástica anclada arriba (Pushdown)	Tríceps	Ancóneo	Bandas elásticas	Extensión de codo	Principiante	
+511	Extensión de tríceps tras nuca con banda elástica	Tríceps	Core	Bandas elásticas	Extensión de codo	Principiante	
+512	Patada de tríceps con banda elástica	Tríceps	Deltoides posterior	Bandas elásticas	Extensión de codo	Principiante	
+513	Press francés con mancuernas y giro (Rolling Triceps Extension)	Tríceps	Dorsal ancho, Deltoides posterior	Mancuernas	Extensión de codo	Intermedio	
+514	Extensión de tríceps en polea alta con cuerda larga (doble cuerda)	Tríceps	Ancóneo	Polea	Extensión de codo	Principiante	
+515	Extensión de tríceps en polea sentado con espalda apoyada	Tríceps	Ancóneo	Polea	Extensión de codo	Principiante	
+516	Press California con barra	Tríceps	Pecho, Deltoides anterior	Barra	Extensión de codo	Avanzado	
+517	Extensión de tríceps en máquina tras nuca (Overhead Machine)	Tríceps	Ancóneo	Máquina	Extensión de codo	Principiante	
+518	Extensión de tríceps con barra recta en polea baja (tras nuca)	Tríceps	Core	Polea	Extensión de codo	Intermedio	
+519	Press de banca con bloque (Board Press) agarre cerrado	Tríceps	Pecho, Deltoides anterior	Barra	Empuje horizontal	Avanzado	
+520	Extensión de tríceps unilateral con banda elástica	Tríceps	Ancóneo	Bandas elásticas	Extensión de codo	Principiante	
+521	Press de tríceps en máquina Hammer Strength sentado	Tríceps	Deltoides anterior	Máquina	Empuje vertical	Principiante	
+522	Curl de muñeca sentado con barra (agarre supino)	Antebrazos	Flexores del antebrazo	Barra	Flexión de muñeca	Principiante	curl-de-muneca
+523	Curl de muñeca tras espalda de pie con barra	Antebrazos	Flexores del antebrazo	Barra	Flexión de muñeca	Principiante	
+524	Curl de muñeca inverso sentado con barra (agarre prono)	Antebrazos	Extensores del antebrazo	Barra	Extensión de muñeca	Principiante	
+525	Curl de bíceps inverso con barra recta (agarre prono)	Antebrazos	Braquiorradial, Braquial	Barra	Flexión de codo	Principiante	
+526	Curl de bíceps inverso con barra Z (agarre prono)	Antebrazos	Braquiorradial, Braquial	Barra	Flexión de codo	Principiante	
+527	Curl de muñeca con mancuerna apoyado en banco (supino)	Antebrazos	Flexores del antebrazo	Mancuernas	Flexión de muñeca	Principiante	
+528	Curl de muñeca con mancuerna apoyado en banco (prono)	Antebrazos	Extensores del antebrazo	Mancuernas	Extensión de muñeca	Principiante	
+529	Curl de muñeca bilateral con mancuernas sobre muslos	Antebrazos	Flexores del antebrazo	Mancuernas	Flexión de muñeca	Principiante	
+530	Curl inverso con mancuernas de pie	Antebrazos	Braquiorradial, Bíceps	Mancuernas	Flexión de codo	Principiante	
+531	Pronación y supinación de antebrazo con mancuerna (agarre en extremo)	Antebrazos	Pronadores, Supinadores	Mancuernas	Rotación de antebrazo	Principiante	
+532	Desviación radial de muñeca con mancuerna (agarre en extremo)	Antebrazos	Braquiorradial	Mancuernas	Desviación radial	Principiante	
+533	Desviación cubital de muñeca con mancuerna (agarre en extremo)	Antebrazos	Flexor cubital del carpo	Mancuernas	Desviación cubital	Principiante	
+534	Curl de dedos con barra (Finger Curls)	Antebrazos	Flexores de los dedos	Barra	Fuerza de agarre	Principiante	
+535	Curl de dedos con mancuernas	Antebrazos	Flexores de los dedos	Mancuernas	Fuerza de agarre	Principiante	
+536	Curl de muñeca en polea baja con barra recta (supino)	Antebrazos	Flexores del antebrazo	Polea	Flexión de muñeca	Principiante	
+537	Curl de muñeca en polea baja con barra recta (prono)	Antebrazos	Extensores del antebrazo	Polea	Extensión de muñeca	Principiante	
+538	Curl inverso en polea baja con barra recta	Antebrazos	Braquiorradial, Bíceps	Polea	Flexión de codo	Principiante	
+539	Curl inverso en polea baja con barra Z	Antebrazos	Braquiorradial, Bíceps	Polea	Flexión de codo	Principiante	
+540	Curl de muñeca unilateral en polea baja	Antebrazos	Flexores del antebrazo	Polea	Flexión de muñeca	Principiante	
+541	Rodillo de muñeca (Wrist Roller) enrollando hacia arriba	Antebrazos	Extensores del antebrazo, Hombros	Accesorio de agarre	Extensión de muñeca	Intermedio	
+542	Rodillo de muñeca (Wrist Roller) enrollando hacia abajo	Antebrazos	Flexores del antebrazo	Accesorio de agarre	Flexión de muñeca	Intermedio	
+543	Pellizco de discos isométrico (Plate Pinch Hold)	Antebrazos	Pulgar, Flexores de dedos	Disco	Fuerza de agarre	Intermedio	
+544	Paseo con pellizco de discos (Plate Pinch Walk)	Antebrazos	Trapecio, Core	Disco	Acarreo / Agarre	Intermedio	
+545	Volteo de disco en el aire (Plate Flip)	Antebrazos	Flexores y extensores	Disco	Fuerza de agarre	Avanzado	
+546	Cuelgue pasivo en barra fija (Dead Hang bilateral)	Antebrazos	Dorsal ancho, Hombros	Peso corporal	Fuerza de agarre	Principiante	colgarse-de-la-barra
+547	Cuelgue pasivo en barra fija unilateral	Antebrazos	Dorsal ancho, Hombros	Peso corporal	Fuerza de agarre	Avanzado	
+548	Cuelgue en barra con toalla (Towel Hang)	Antebrazos	Bíceps, Dorsal ancho	Peso corporal	Fuerza de agarre	Avanzado	
+549	Cuelgue en barra gruesa (Fat Bar Hang)	Antebrazos	Flexores de dedos	Barra especial	Fuerza de agarre	Avanzado	
+550	Sostener barra pesada de pie (Barbell Hold)	Antebrazos	Trapecio, Core	Barra	Fuerza de agarre	Intermedio	
+551	Sostener mancuernas pesadas por la cabeza hexagonal (Hex Hold)	Antebrazos	Flexores de dedos	Mancuernas	Fuerza de agarre	Intermedio	
+552	Apretar pinza de mano (Hand Gripper)	Antebrazos	Flexores de dedos	Accesorio de agarre	Fuerza de agarre	Principiante	
+553	Extensión de dedos con goma elástica	Antebrazos	Extensores de dedos	Bandas elásticas	Extensión de dedos	Principiante	
+554	Paseo del granjero con mancuernas (enfoque agarre)	Antebrazos	Trapecio, Core	Mancuernas	Acarreo / Agarre	Principiante	paseo-del-granjero
+555	Paseo del granjero con kettlebells (enfoque agarre)	Antebrazos	Trapecio, Core	Kettlebell	Acarreo / Agarre	Principiante	
+556	Paseo del granjero con barra hexagonal	Antebrazos	Trapecio, Core	Barra especial	Acarreo / Agarre	Intermedio	
+557	Paseo del granjero con mancuernas y toallas	Antebrazos	Trapecio, Core	Mancuernas	Acarreo / Agarre	Avanzado	
+558	Sostener kettlebell invertida (Bottoms-Up Hold)	Antebrazos	Hombros, Core	Kettlebell	Fuerza de agarre	Intermedio	
+559	Curl de muñeca en máquina Smith (tras espalda)	Antebrazos	Flexores del antebrazo	Máquina Smith	Flexión de muñeca	Principiante	
+560	Pronación en polea con cuerda/cinta	Antebrazos	Pronadores	Polea	Rotación de antebrazo	Intermedio	
+561	Supinación en polea con cuerda/cinta	Antebrazos	Supinadores	Polea	Rotación de antebrazo	Intermedio	
+562	Sentadilla trasera con barra (barra alta / High Bar)	Cuádriceps	Glúteos, Isquiotibiales, Core	Barra	Dominante de rodilla	Intermedio	sentadilla
+563	Sentadilla trasera con barra (barra baja / Low Bar)	Cuádriceps	Glúteos, Isquiotibiales, Lumbares	Barra	Dominante de rodilla	Intermedio	
+564	Sentadilla trasera con pausa abajo (Pause Squat)	Cuádriceps	Glúteos, Core	Barra	Dominante de rodilla	Intermedio	
+565	Sentadilla trasera con talones elevados (Heel Elevated)	Cuádriceps	Glúteos, Core	Barra	Dominante de rodilla	Intermedio	
+566	Sentadilla trasera a cajón (Box Squat)	Cuádriceps	Glúteos, Isquiotibiales	Barra	Dominante de rodilla	Intermedio	
+567	Sentadilla trasera tempo lento (3-1-1)	Cuádriceps	Glúteos, Core	Barra	Dominante de rodilla	Intermedio	
+568	Sentadilla trasera desde pines (Pin Squat)	Cuádriceps	Glúteos, Core	Barra	Dominante de rodilla	Avanzado	
+569	Sentadilla frontal con barra (agarre olímpico)	Cuádriceps	Core, Espalda alta, Glúteos	Barra	Dominante de rodilla	Avanzado	sentadilla-frontal
+570	Sentadilla frontal con barra (agarre cruzado)	Cuádriceps	Core, Espalda alta, Glúteos	Barra	Dominante de rodilla	Intermedio	
+571	Sentadilla frontal con barra (con straps)	Cuádriceps	Core, Espalda alta, Glúteos	Barra	Dominante de rodilla	Intermedio	
+572	Sentadilla Zercher con barra	Cuádriceps	Core, Espalda alta, Bíceps, Glúteos	Barra	Dominante de rodilla	Avanzado	
+573	Sentadilla sobre la cabeza con barra (Overhead Squat)	Cuádriceps	Hombros, Core, Glúteos	Barra	Dominante de rodilla	Avanzado	
+574	Sentadilla con barra de seguridad (Safety Squat Bar)	Cuádriceps	Glúteos, Core, Espalda alta	Barra especial	Dominante de rodilla	Intermedio	
+575	Sentadilla Hack con barra tras las piernas	Cuádriceps	Glúteos, Isquiotibiales	Barra	Dominante de rodilla	Avanzado	
+576	Sentadilla en máquina Smith (pies adelante)	Cuádriceps	Glúteos, Isquiotibiales	Máquina Smith	Dominante de rodilla	Principiante	
+577	Sentadilla en máquina Smith (pies debajo / enfoque cuádriceps)	Cuádriceps	Glúteos	Máquina Smith	Dominante de rodilla	Principiante	
+578	Sentadilla en máquina Smith con talones elevados	Cuádriceps	Glúteos	Máquina Smith	Dominante de rodilla	Principiante	
+579	Sentadilla en máquina Smith con pausa	Cuádriceps	Glúteos	Máquina Smith	Dominante de rodilla	Intermedio	
+580	Sentadilla Goblet con mancuerna	Cuádriceps	Glúteos, Core	Mancuernas	Dominante de rodilla	Principiante	sentadilla-goblet
+581	Sentadilla Goblet con mancuerna y talones elevados	Cuádriceps	Glúteos, Core	Mancuernas	Dominante de rodilla	Principiante	
+582	Sentadilla con mancuernas a los lados (Suitcase Squat)	Cuádriceps	Glúteos, Antebrazos	Mancuernas	Dominante de rodilla	Principiante	
+583	Sentadilla frontal con dos mancuernas en hombros	Cuádriceps	Glúteos, Core	Mancuernas	Dominante de rodilla	Intermedio	
+584	Sentadilla Goblet con kettlebell	Cuádriceps	Glúteos, Core	Kettlebell	Dominante de rodilla	Principiante	
+585	Sentadilla frontal doble con kettlebells (Rack Squat)	Cuádriceps	Glúteos, Core, Espalda alta	Kettlebell	Dominante de rodilla	Intermedio	
+586	Sentadilla frontal unilateral con kettlebell	Cuádriceps	Glúteos, Oblicuos, Core	Kettlebell	Dominante de rodilla	Intermedio	
+587	Sentadilla Landmine (agarre al pecho)	Cuádriceps	Glúteos, Core	Barra	Dominante de rodilla	Principiante	
+588	Sentadilla Landmine Hack (espalda a la barra)	Cuádriceps	Glúteos, Core	Barra	Dominante de rodilla	Intermedio	
+589	Sentadilla con cinturón (Belt Squat en máquina)	Cuádriceps	Glúteos, Aductores	Máquina	Dominante de rodilla	Principiante	
+590	Sentadilla con cinturón en polea baja	Cuádriceps	Glúteos	Polea	Dominante de rodilla	Intermedio	
+591	Sentadilla en polea baja (Goblet en polea)	Cuádriceps	Glúteos, Core	Polea	Dominante de rodilla	Principiante	
+592	Sentadilla Hack en máquina (pies bajos)	Cuádriceps	Glúteos	Máquina	Dominante de rodilla	Principiante	
+593	Sentadilla Hack en máquina (pies cerrados)	Cuádriceps	Glúteos	Máquina	Dominante de rodilla	Intermedio	sentadilla-hack
+594	Sentadilla Hack en máquina unilateral	Cuádriceps	Glúteos	Máquina	Dominante de rodilla	Avanzado	
+595	Sentadilla Hack inversa en máquina (V-Squat mirando hacia el respaldo)	Cuádriceps	Glúteos, Isquiotibiales	Máquina	Dominante de rodilla	Principiante	
+596	Sentadilla en máquina V-Squat (espalda al respaldo)	Cuádriceps	Glúteos	Máquina	Dominante de rodilla	Principiante	
+597	Sentadilla en máquina Péndulo (Pendulum Squat)	Cuádriceps	Glúteos	Máquina	Dominante de rodilla	Intermedio	
+598	Sentadilla Sissy en banco específico (Sissy Squat Bench)	Cuádriceps	Core, Flexores de cadera	Peso corporal	Dominante de rodilla	Intermedio	
+599	Sentadilla Sissy con disco en el pecho	Cuádriceps	Core	Disco	Dominante de rodilla	Avanzado	
+600	Sentadilla Sissy libre (sin banco)	Cuádriceps	Core, Gemelos	Peso corporal	Dominante de rodilla	Avanzado	
+601	Prensa de piernas a 45° (pies bajos/medios para cuádriceps)	Cuádriceps	Glúteos	Máquina	Dominante de rodilla	Principiante	
+602	Prensa de piernas a 45° (pies juntos)	Cuádriceps	Glúteos	Máquina	Dominante de rodilla	Principiante	
+603	Prensa de piernas a 45° unilateral (a una pierna)	Cuádriceps	Glúteos	Máquina	Dominante de rodilla	Intermedio	
+604	Prensa de piernas horizontal en máquina selectorizada	Cuádriceps	Glúteos	Máquina	Dominante de rodilla	Principiante	
+605	Prensa de piernas horizontal unilateral	Cuádriceps	Glúteos	Máquina	Dominante de rodilla	Intermedio	
+606	Prensa de piernas vertical (Vertical Leg Press)	Cuádriceps	Glúteos, Isquiotibiales	Máquina	Dominante de rodilla	Intermedio	
+607	Prensa de piernas isoinercial / placas independientes (Hammer)	Cuádriceps	Glúteos	Máquina	Dominante de rodilla	Principiante	
+608	Extensión de cuádriceps en máquina sentada (bilateral)	Cuádriceps	Recto femoral	Máquina	Extensión de rodilla	Principiante	extension-de-cuadriceps
+609	Extensión de cuádriceps en máquina unilateral	Cuádriceps	Recto femoral	Máquina	Extensión de rodilla	Principiante	
+610	Extensión de cuádriceps en máquina (puntas hacia afuera)	Cuádriceps	Vasto medial	Máquina	Extensión de rodilla	Principiante	
+611	Extensión de cuádriceps en máquina (puntas hacia adentro)	Cuádriceps	Vasto lateral	Máquina	Extensión de rodilla	Principiante	
+612	Extensión de cuádriceps en máquina con pausa isométrica arriba	Cuádriceps	Recto femoral	Máquina	Extensión de rodilla	Intermedio	
+613	Extensión de cuádriceps en polea baja con tobillera	Cuádriceps	Recto femoral	Polea	Extensión de rodilla	Principiante	
+614	Extensión de cuádriceps sentado con banda elástica	Cuádriceps	Recto femoral	Bandas elásticas	Extensión de rodilla	Principiante	
+615	Extensión de rodilla terminal con banda elástica (TKE)	Cuádriceps	Vasto medial	Bandas elásticas	Extensión de rodilla	Principiante	
+616	Extensión de cuádriceps tumbado (Reverse Nordic Curl)	Cuádriceps	Core, Flexores de cadera	Peso corporal	Extensión de rodilla	Avanzado	
+617	Extensión de cuádriceps Reverse Nordic asistido con banda	Cuádriceps	Core	Bandas elásticas	Extensión de rodilla	Intermedio	
+618	Sentadilla Búlgara con mancuernas (torso erguido, enfoque cuádriceps)	Cuádriceps	Glúteos, Aductores	Mancuernas	Unilateral de pierna	Intermedio	sentadilla-bulgara
+619	Sentadilla Búlgara con barra trasera	Cuádriceps	Glúteos, Core	Barra	Unilateral de pierna	Avanzado	
+620	Sentadilla Búlgara en máquina Smith	Cuádriceps	Glúteos	Máquina Smith	Unilateral de pierna	Intermedio	
+621	Sentadilla Búlgara con mancuerna en mano contraria (contralateral)	Cuádriceps	Glúteos, Core	Mancuernas	Unilateral de pierna	Intermedio	
+622	Sentadilla Búlgara con kettlebell en posición Goblet	Cuádriceps	Glúteos, Core	Kettlebell	Unilateral de pierna	Intermedio	
+623	Sentadilla Búlgara con peso corporal	Cuádriceps	Glúteos	Peso corporal	Unilateral de pierna	Principiante	
+624	Sentadilla Búlgara con déficit (pie delantero elevado)	Cuádriceps	Glúteos	Mancuernas	Unilateral de pierna	Avanzado	
+625	Sentadilla Split (zancada estática) con mancuernas	Cuádriceps	Glúteos	Mancuernas	Unilateral de pierna	Principiante	
+626	Sentadilla Split con barra trasera	Cuádriceps	Glúteos, Core	Barra	Unilateral de pierna	Intermedio	
+627	Sentadilla Split en máquina Smith	Cuádriceps	Glúteos	Máquina Smith	Unilateral de pierna	Principiante	
+628	Sentadilla Split con pie delantero elevado (FFE Split Squat)	Cuádriceps	Glúteos, Gemelos	Mancuernas	Unilateral de pierna	Intermedio	
+629	Sentadilla Split ATG (rodilla sobre punta del pie)	Cuádriceps	Gemelos, Flexores de cadera	Mancuernas	Unilateral de pierna	Intermedio	
+630	Sentadilla Split con talón delantero elevado	Cuádriceps	Glúteos	Mancuernas	Unilateral de pierna	Intermedio	
+631	Sentadilla Split con barra Landmine	Cuádriceps	Glúteos, Core	Barra	Unilateral de pierna	Intermedio	
+632	Zancadas caminando (Walking Lunges) con mancuernas (paso corto)	Cuádriceps	Glúteos, Gemelos	Mancuernas	Unilateral de pierna	Principiante	zancadas-caminando
+633	Zancadas caminando con barra trasera	Cuádriceps	Glúteos, Core	Barra	Unilateral de pierna	Intermedio	
+634	Zancadas caminando con kettlebells	Cuádriceps	Glúteos, Antebrazos	Kettlebell	Unilateral de pierna	Principiante	
+635	Zancadas caminando con disco sobre la cabeza	Cuádriceps	Glúteos, Hombros, Core	Disco	Unilateral de pierna	Avanzado	
+636	Zancadas hacia adelante (Forward Lunges) con mancuernas	Cuádriceps	Glúteos	Mancuernas	Unilateral de pierna	Principiante	
+637	Zancadas hacia adelante con barra	Cuádriceps	Glúteos, Core	Barra	Unilateral de pierna	Intermedio	
+638	Zancadas inversas (Reverse Lunges) con mancuernas	Cuádriceps	Glúteos	Mancuernas	Unilateral de pierna	Principiante	
+639	Zancadas inversas con barra trasera	Cuádriceps	Glúteos, Core	Barra	Unilateral de pierna	Intermedio	
+640	Zancadas inversas en máquina Smith	Cuádriceps	Glúteos	Máquina Smith	Unilateral de pierna	Principiante	
+641	Zancadas inversas desde déficit (sobre disco o cajón)	Cuádriceps	Glúteos	Mancuernas	Unilateral de pierna	Intermedio	
+642	Zancadas laterales (Side Lunges) con mancuernas	Cuádriceps	Aductores, Glúteos	Mancuernas	Unilateral de pierna	Intermedio	
+643	Zancadas laterales con barra	Cuádriceps	Aductores, Glúteos	Barra	Unilateral de pierna	Intermedio	
+644	Sentadilla Cosaca (Cossack Squat) con peso corporal	Cuádriceps	Aductores, Glúteos	Peso corporal	Unilateral de pierna	Intermedio	
+645	Sentadilla Cosaca con kettlebell o mancuerna	Cuádriceps	Aductores, Glúteos	Kettlebell	Unilateral de pierna	Avanzado	
+646	Subidas al cajón (Step-ups) con mancuernas	Cuádriceps	Glúteos, Gemelos	Mancuernas	Unilateral de pierna	Principiante	subidas-al-cajon
+647	Subidas al cajón con barra	Cuádriceps	Glúteos, Core	Barra	Unilateral de pierna	Intermedio	
+648	Subidas al cajón laterales	Cuádriceps	Glúteos, Aductores	Mancuernas	Unilateral de pierna	Intermedio	
+649	Step-down (bajada controlada del cajón / Poliquin Step-up)	Cuádriceps	Vasto medial, Gemelos	Mancuernas	Unilateral de pierna	Principiante	
+650	Step-down de Petersen (talón elevado)	Cuádriceps	Vasto medial	Peso corporal	Unilateral de pierna	Principiante	
+651	Sentadilla a una pierna (Pistol Squat) libre	Cuádriceps	Glúteos, Core, Movilidad	Peso corporal	Unilateral de pierna	Avanzado	
+652	Sentadilla Pistol asistida en suspensión (TRX)	Cuádriceps	Glúteos, Core	Anillas / TRX	Unilateral de pierna	Intermedio	
+653	Sentadilla Pistol a cajón (Box Pistol Squat)	Cuádriceps	Glúteos, Core	Peso corporal	Unilateral de pierna	Intermedio	
+654	Sentadilla Skater (patinador) con peso corporal	Cuádriceps	Glúteos, Core	Peso corporal	Unilateral de pierna	Intermedio	
+655	Sentadilla Skater con mancuernas	Cuádriceps	Glúteos, Core	Mancuernas	Unilateral de pierna	Avanzado	
+656	Sentadilla isométrica en pared (Wall Sit)	Cuádriceps	Glúteos, Core	Peso corporal	Isométrico de pierna	Principiante	
+657	Sentadilla isométrica en pared con disco sobre muslos	Cuádriceps	Glúteos, Core	Disco	Isométrico de pierna	Intermedio	
+658	Sentadilla isométrica en pared a una pierna	Cuádriceps	Glúteos, Core	Peso corporal	Isométrico de pierna	Avanzado	
+659	Sentadilla con salto (Jump Squat)	Cuádriceps	Glúteos, Gemelos	Peso corporal	Pliometría	Intermedio	
+660	Zancadas con salto alterno (Jumping Lunges)	Cuádriceps	Glúteos, Gemelos	Peso corporal	Pliometría	Avanzado	
+661	Saltos al cajón (Box Jumps)	Cuádriceps	Glúteos, Gemelos	Peso corporal	Pliometría	Intermedio	
+662	Empuje de trineo pesado (Sled Push / Prowler)	Cuádriceps	Glúteos, Gemelos, Core	Trineo	Acarreo / Empuje	Intermedio	
+663	Arrastre de trineo hacia atrás (Reverse Sled Drag)	Cuádriceps	Vasto medial, Gemelos	Trineo	Acarreo / Tirón	Principiante	
+664	Sentadilla con peso corporal (Air Squat)	Cuádriceps	Glúteos	Peso corporal	Dominante de rodilla	Principiante	
+665	Sentadilla con banda elástica bajo los pies	Cuádriceps	Glúteos	Bandas elásticas	Dominante de rodilla	Principiante	
+666	Sentadilla en suspensión (TRX)	Cuádriceps	Glúteos, Core	Anillas / TRX	Dominante de rodilla	Principiante	
+667	Sentadilla Búlgara en suspensión (TRX)	Cuádriceps	Glúteos, Core	Anillas / TRX	Unilateral de pierna	Intermedio	
+668	Thruster con barra (sentadilla frontal + press militar)	Cuádriceps	Hombros, Glúteos, Tríceps	Barra	Compuesto de cuerpo completo	Avanzado	
+669	Thruster con mancuernas	Cuádriceps	Hombros, Glúteos, Tríceps	Mancuernas	Compuesto de cuerpo completo	Intermedio	
+670	Thruster con kettlebells	Cuádriceps	Hombros, Glúteos, Core	Kettlebell	Compuesto de cuerpo completo	Intermedio	
+671	Sentadilla con barra hexagonal (enfoque cuádriceps)	Cuádriceps	Glúteos, Espalda	Barra especial	Dominante de rodilla	Principiante	
+672	Sentadilla ciclista con mancuernas (pies juntos, talones elevados)	Cuádriceps	Recto femoral, Vasto lateral	Mancuernas	Dominante de rodilla	Intermedio	
+673	Sentadilla ciclista con barra	Cuádriceps	Recto femoral, Glúteos	Barra	Dominante de rodilla	Intermedio	
+674	Sentadilla en máquina de prensa invertida	Cuádriceps	Glúteos	Máquina	Dominante de rodilla	Principiante	
+675	Aducción de cadera en máquina sentada (enfoque muslo interno)	Cuádriceps	Aductores, Cuádriceps	Máquina	Aducción de cadera	Principiante	aductores-en-maquina
+676	Sentadilla en barra Landmine a una pierna (Split)	Cuádriceps	Glúteos, Core	Barra	Unilateral de pierna	Intermedio	
+677	Peso muerto rumano (RDL) con barra	Isquiotibiales	Glúteos, Lumbares, Antebrazos	Barra	Bisagra de cadera	Intermedio	peso-muerto-rumano
+678	Peso muerto rumano con barra con déficit	Isquiotibiales	Glúteos, Lumbares	Barra	Bisagra de cadera	Avanzado	
+679	Peso muerto rumano con barra (agarre Snatch)	Isquiotibiales	Glúteos, Espalda alta, Lumbares	Barra	Bisagra de cadera	Avanzado	
+680	Peso muerto piernas rígidas (Stiff-Leg Deadlift) con barra	Isquiotibiales	Glúteos, Lumbares	Barra	Bisagra de cadera	Intermedio	
+681	Peso muerto piernas rígidas con déficit con barra	Isquiotibiales	Glúteos, Lumbares	Barra	Bisagra de cadera	Avanzado	
+682	Peso muerto rumano en máquina Smith	Isquiotibiales	Glúteos, Lumbares	Máquina Smith	Bisagra de cadera	Principiante	
+683	Peso muerto piernas rígidas en máquina Smith	Isquiotibiales	Glúteos, Lumbares	Máquina Smith	Bisagra de cadera	Principiante	
+684	Peso muerto rumano con barra hexagonal (Trap Bar)	Isquiotibiales	Glúteos, Lumbares	Barra especial	Bisagra de cadera	Intermedio	
+685	Peso muerto rumano con mancuernas	Isquiotibiales	Glúteos, Lumbares, Antebrazos	Mancuernas	Bisagra de cadera	Principiante	peso-muerto-rumano-con-mancuernas
+686	Peso muerto piernas rígidas con mancuernas	Isquiotibiales	Glúteos, Lumbares	Mancuernas	Bisagra de cadera	Principiante	
+687	Peso muerto rumano a una pierna con mancuernas	Isquiotibiales	Glúteos, Core, Estabilizadores	Mancuernas	Bisagra de cadera	Intermedio	
+688	Peso muerto rumano a una pierna con mancuerna contralateral	Isquiotibiales	Glúteos, Core	Mancuernas	Bisagra de cadera	Intermedio	
+689	Peso muerto rumano en postura B-Stance (apoyo en punta atrás) con mancuernas	Isquiotibiales	Glúteos	Mancuernas	Bisagra de cadera	Principiante	
+690	Peso muerto rumano en postura B-Stance con barra	Isquiotibiales	Glúteos, Lumbares	Barra	Bisagra de cadera	Intermedio	
+691	Peso muerto rumano en postura B-Stance en máquina Smith	Isquiotibiales	Glúteos	Máquina Smith	Bisagra de cadera	Principiante	
+692	Peso muerto rumano con kettlebell (bilateral)	Isquiotibiales	Glúteos, Lumbares	Kettlebell	Bisagra de cadera	Principiante	
+693	Peso muerto rumano doble con kettlebells	Isquiotibiales	Glúteos, Lumbares	Kettlebell	Bisagra de cadera	Principiante	
+694	Peso muerto rumano a una pierna con kettlebell	Isquiotibiales	Glúteos, Core	Kettlebell	Bisagra de cadera	Intermedio	
+695	Peso muerto rumano con barra Landmine (bilateral)	Isquiotibiales	Glúteos, Core	Barra	Bisagra de cadera	Principiante	
+696	Peso muerto rumano a una pierna con barra Landmine	Isquiotibiales	Glúteos, Core	Barra	Bisagra de cadera	Intermedio	
+697	Peso muerto rumano en polea baja (con barra recta)	Isquiotibiales	Glúteos	Polea	Bisagra de cadera	Principiante	
+698	Peso muerto rumano en polea baja a una pierna	Isquiotibiales	Glúteos, Core	Polea	Bisagra de cadera	Intermedio	
+699	Peso muerto rumano con banda elástica	Isquiotibiales	Glúteos	Bandas elásticas	Bisagra de cadera	Principiante	
+700	Buenos días (Good Mornings) de pie con barra	Isquiotibiales	Glúteos, Lumbares	Barra	Bisagra de cadera	Intermedio	buenos-dias
+701	Buenos días sentado con barra	Isquiotibiales	Lumbares, Glúteos	Barra	Bisagra de cadera	Intermedio	
+702	Buenos días con barra de seguridad (Safety Squat Bar)	Isquiotibiales	Glúteos, Lumbares	Barra especial	Bisagra de cadera	Intermedio	
+703	Buenos días en máquina Smith	Isquiotibiales	Glúteos, Lumbares	Máquina Smith	Bisagra de cadera	Principiante	
+704	Buenos días con banda elástica	Isquiotibiales	Glúteos, Lumbares	Bandas elásticas	Bisagra de cadera	Principiante	
+705	Buenos días con mancuerna tras nuca o en pecho	Isquiotibiales	Glúteos, Lumbares	Mancuernas	Bisagra de cadera	Principiante	
+706	Curl femoral tumbado en máquina (bilateral)	Isquiotibiales	Gemelos	Máquina	Flexión de rodilla	Principiante	curl-femoral-tumbado
+707	Curl femoral tumbado en máquina unilateral	Isquiotibiales	Gemelos	Máquina	Flexión de rodilla	Principiante	
+708	Curl femoral tumbado en máquina (puntas hacia afuera)	Isquiotibiales	Bíceps femoral	Máquina	Flexión de rodilla	Intermedio	
+709	Curl femoral tumbado en máquina (puntas hacia adentro)	Isquiotibiales	Semitendinoso, Semimembranoso	Máquina	Flexión de rodilla	Intermedio	
+710	Curl femoral tumbado en máquina (con flexión plantar/puntas estiradas)	Isquiotibiales	Isquiotibiales (aislamiento)	Máquina	Flexión de rodilla	Intermedio	
+711	Curl femoral tumbado en máquina (con dorsiflexión/puntas recogidas)	Isquiotibiales	Gemelos	Máquina	Flexión de rodilla	Principiante	
+712	Curl femoral tumbado en máquina (1.5 repeticiones)	Isquiotibiales	Gemelos	Máquina	Flexión de rodilla	Intermedio	
+713	Curl femoral sentado en máquina (bilateral)	Isquiotibiales	Gemelos	Máquina	Flexión de rodilla	Principiante	curl-femoral-sentado
+714	Curl femoral sentado en máquina unilateral	Isquiotibiales	Gemelos	Máquina	Flexión de rodilla	Principiante	
+715	Curl femoral sentado en máquina (inclinado hacia adelante)	Isquiotibiales	Isquiotibiales (estiramiento máximo)	Máquina	Flexión de rodilla	Intermedio	
+716	Curl femoral sentado en máquina (pausa isométrica)	Isquiotibiales	Gemelos	Máquina	Flexión de rodilla	Intermedio	
+717	Curl femoral de pie en máquina unilateral	Isquiotibiales	Gemelos, Glúteos	Máquina	Flexión de rodilla	Principiante	
+718	Curl femoral arrodillado en máquina unilateral	Isquiotibiales	Glúteos	Máquina	Flexión de rodilla	Principiante	
+719	Curl femoral tumbado con mancuerna entre los pies	Isquiotibiales	Gemelos	Mancuernas	Flexión de rodilla	Intermedio	
+720	Curl femoral tumbado en polea baja con tobillera (unilateral)	Isquiotibiales	Gemelos	Polea	Flexión de rodilla	Principiante	
+721	Curl femoral de pie en polea baja con tobillera	Isquiotibiales	Glúteos	Polea	Flexión de rodilla	Principiante	
+722	Curl femoral sentado en banco con polea baja	Isquiotibiales	Gemelos	Polea	Flexión de rodilla	Intermedio	
+723	Curl femoral tumbado con banda elástica	Isquiotibiales	Gemelos	Bandas elásticas	Flexión de rodilla	Principiante	
+724	Curl femoral sentado con banda elástica	Isquiotibiales	Gemelos	Bandas elásticas	Flexión de rodilla	Principiante	
+725	Curl femoral nórdico (Nordic Hamstring Curl) completo	Isquiotibiales	Glúteos, Gemelos, Core	Peso corporal	Flexión de rodilla	Avanzado	curl-nordico
+726	Curl femoral nórdico excéntrico (bajada controlada)	Isquiotibiales	Glúteos, Core	Peso corporal	Flexión de rodilla	Intermedio	
+727	Curl femoral nórdico asistido con banda elástica	Isquiotibiales	Glúteos, Core	Bandas elásticas	Flexión de rodilla	Intermedio	
+728	Glute-Ham Raise (GHR) en banco GHD	Isquiotibiales	Glúteos, Gemelos, Lumbares	Máquina	Flexión de rodilla	Avanzado	
+729	Glute-Ham Raise en GHD con disco o banda	Isquiotibiales	Glúteos, Lumbares	Disco	Flexión de rodilla	Avanzado	
+730	Curl femoral deslizante en el suelo (Slider Leg Curl bilateral)	Isquiotibiales	Glúteos, Core	Peso corporal	Flexión de rodilla	Intermedio	
+731	Curl femoral deslizante en el suelo (Slider Leg Curl unilateral)	Isquiotibiales	Glúteos, Core	Peso corporal	Flexión de rodilla	Avanzado	
+732	Curl femoral en fitball (pelota suiza) bilateral	Isquiotibiales	Glúteos, Core	Fitball	Flexión de rodilla	Principiante	
+733	Curl femoral en fitball unilateral	Isquiotibiales	Glúteos, Core	Fitball	Flexión de rodilla	Avanzado	
+734	Curl femoral en suspensión (TRX bilateral)	Isquiotibiales	Glúteos, Core	Anillas / TRX	Flexión de rodilla	Intermedio	
+735	Curl femoral en suspensión (TRX unilateral)	Isquiotibiales	Glúteos, Core	Anillas / TRX	Flexión de rodilla	Avanzado	
+736	Curl femoral con rodillo de espuma o discos deslizantes	Isquiotibiales	Glúteos, Core	Peso corporal	Flexión de rodilla	Intermedio	
+737	Swing con kettlebell ruso (a la altura del pecho)	Isquiotibiales	Glúteos, Lumbares, Core	Kettlebell	Bisagra de cadera	Intermedio	
+738	Swing con kettlebell a una mano	Isquiotibiales	Glúteos, Core, Antebrazos	Kettlebell	Bisagra de cadera	Intermedio	
+739	Swing con mancuerna	Isquiotibiales	Glúteos, Lumbares, Core	Mancuernas	Bisagra de cadera	Principiante	
+740	Hiperextensiones en banco a 45° (enfoque isquiotibiales)	Isquiotibiales	Glúteos, Lumbares	Peso corporal	Bisagra de cadera	Principiante	
+741	Hiperextensiones en banco a 45° unilateral	Isquiotibiales	Glúteos, Lumbares	Peso corporal	Bisagra de cadera	Intermedio	
+742	Hiperextensiones en banco a 45° con barra (enfoque isquios)	Isquiotibiales	Glúteos, Lumbares	Barra	Bisagra de cadera	Avanzado	
+743	Prensa de piernas a 45° con pies altos (enfoque isquios y glúteo)	Isquiotibiales	Glúteos, Cuádriceps	Máquina	Bisagra de cadera	Principiante	
+744	Puente de isquiotibiales largo (talones lejos del glúteo)	Isquiotibiales	Glúteos, Core	Peso corporal	Extensión de cadera	Principiante	
+745	Puente de isquiotibiales largo unilateral	Isquiotibiales	Glúteos, Core	Peso corporal	Extensión de cadera	Intermedio	
+746	Caminata de isquiotibiales en puente (Hamstring Walkouts)	Isquiotibiales	Glúteos, Core	Peso corporal	Extensión de cadera	Principiante	
+747	Puente isométrico de isquiotibiales con pies elevados en banco	Isquiotibiales	Glúteos	Peso corporal	Isométrico de pierna	Intermedio	
+748	Peso muerto rumano en máquina de placas (Pendulum/RDL Machine)	Isquiotibiales	Glúteos, Lumbares	Máquina	Bisagra de cadera	Principiante	
+749	Peso muerto con mancuernas en posición sumo (enfoque isquios)	Isquiotibiales	Glúteos, Aductores	Mancuernas	Bisagra de cadera	Principiante	
+750	Pull-through en polea baja con cuerda (enfoque isquios)	Isquiotibiales	Glúteos, Lumbares	Polea	Bisagra de cadera	Principiante	
+751	Curl femoral en banco inclinado con mancuerna entre los pies	Isquiotibiales	Gemelos	Mancuernas	Flexión de rodilla	Intermedio	
+752	Arrastre de trineo caminando hacia adelante (enfoque cadena posterior)	Isquiotibiales	Glúteos, Gemelos	Trineo	Acarreo / Tirón	Intermedio	
+753	Peso muerto a una pierna con barra (Single-Leg Barbell RDL)	Isquiotibiales	Glúteos, Core	Barra	Bisagra de cadera	Avanzado	
+754	Peso muerto rumano con pausa en el estiramiento (barra)	Isquiotibiales	Glúteos, Lumbares	Barra	Bisagra de cadera	Intermedio	
+755	Curl femoral con anillas de gimnasia	Isquiotibiales	Glúteos, Core	Anillas / TRX	Flexión de rodilla	Intermedio	
+756	Buenos días con kettlebell (en posición rack o espalda)	Isquiotibiales	Glúteos, Lumbares	Kettlebell	Bisagra de cadera	Intermedio	
+757	Hip Thrust con barra	Glúteos	Isquiotibiales, Cuádriceps, Core	Barra	Extensión de cadera	Intermedio	hip-thrust
+758	Hip Thrust con barra y pausa isométrica arriba	Glúteos	Isquiotibiales, Core	Barra	Extensión de cadera	Intermedio	
+759	Hip Thrust con barra y banda elástica en rodillas	Glúteos	Glúteo medio, Isquiotibiales	Barra	Extensión de cadera	Intermedio	
+760	Hip Thrust en postura B-Stance con barra	Glúteos	Isquiotibiales	Barra	Extensión de cadera	Intermedio	
+761	Hip Thrust a una pierna con barra	Glúteos	Isquiotibiales, Core	Barra	Extensión de cadera	Avanzado	
+762	Hip Thrust con barra (1.5 repeticiones)	Glúteos	Isquiotibiales	Barra	Extensión de cadera	Intermedio	
+763	Hip Thrust en máquina específica (Booty Builder / Glute Drive)	Glúteos	Isquiotibiales, Cuádriceps	Máquina	Extensión de cadera	Principiante	
+764	Hip Thrust en máquina específica unilateral	Glúteos	Isquiotibiales	Máquina	Extensión de cadera	Intermedio	
+765	Hip Thrust en máquina Smith	Glúteos	Isquiotibiales, Cuádriceps	Máquina Smith	Extensión de cadera	Principiante	
+766	Hip Thrust en máquina Smith a una pierna	Glúteos	Isquiotibiales	Máquina Smith	Extensión de cadera	Intermedio	
+767	Hip Thrust con mancuerna sobre la cadera	Glúteos	Isquiotibiales	Mancuernas	Extensión de cadera	Principiante	
+768	Hip Thrust a una pierna con mancuerna	Glúteos	Isquiotibiales, Core	Mancuernas	Extensión de cadera	Intermedio	
+769	Hip Thrust en postura B-Stance con mancuerna	Glúteos	Isquiotibiales	Mancuernas	Extensión de cadera	Principiante	
+770	Hip Thrust con kettlebell	Glúteos	Isquiotibiales	Kettlebell	Extensión de cadera	Principiante	
+771	Hip Thrust con peso corporal	Glúteos	Isquiotibiales	Peso corporal	Extensión de cadera	Principiante	
+772	Hip Thrust a una pierna con peso corporal	Glúteos	Isquiotibiales, Core	Peso corporal	Extensión de cadera	Intermedio	
+773	Hip Thrust con pies elevados en banco (elevated)	Glúteos	Isquiotibiales	Barra	Extensión de cadera	Avanzado	
+774	Hip Thrust en máquina de extensión de piernas (adaptado)	Glúteos	Isquiotibiales	Máquina	Extensión de cadera	Intermedio	
+775	Puente de glúteo en el suelo con barra (Glute Bridge)	Glúteos	Isquiotibiales, Core	Barra	Extensión de cadera	Intermedio	
+776	Puente de glúteo en el suelo con mancuerna	Glúteos	Isquiotibiales, Core	Mancuernas	Extensión de cadera	Principiante	
+777	Puente de glúteo en el suelo con disco	Glúteos	Isquiotibiales	Disco	Extensión de cadera	Principiante	
+778	Puente de glúteo en el suelo con peso corporal	Glúteos	Isquiotibiales, Core	Peso corporal	Extensión de cadera	Principiante	puente-de-gluteo
+779	Puente de glúteo en el suelo a una pierna	Glúteos	Isquiotibiales, Core	Peso corporal	Extensión de cadera	Intermedio	
+780	Puente de glúteo en el suelo con banda elástica y abducción arriba	Glúteos	Glúteo medio, Isquiotibiales	Bandas elásticas	Extensión de cadera	Principiante	
+781	Puente de glúteo rana (Frog Pumps) con peso corporal	Glúteos	Aductores	Peso corporal	Extensión de cadera	Principiante	
+782	Puente de glúteo rana (Frog Pumps) con mancuerna	Glúteos	Aductores	Mancuernas	Extensión de cadera	Principiante	
+783	Puente de glúteo en máquina Smith	Glúteos	Isquiotibiales	Máquina Smith	Extensión de cadera	Principiante	
+784	Puente de glúteo Kas (Kas Glute Bridge) con barra	Glúteos	Isquiotibiales	Barra	Extensión de cadera	Intermedio	
+785	Puente de glúteo Kas en máquina Smith	Glúteos	Isquiotibiales	Máquina Smith	Extensión de cadera	Principiante	
+786	Puente de glúteo con pies sobre fitball	Glúteos	Isquiotibiales, Core	Fitball	Extensión de cadera	Intermedio	
+787	Patada de glúteo en polea baja de pie (extensión recta)	Glúteos	Isquiotibiales, Core	Polea	Extensión de cadera	Principiante	patada-de-gluteo-en-polea
+788	Patada de glúteo en polea baja en diagonal (30° hacia afuera)	Glúteos	Glúteo medio	Polea	Extensión de cadera	Principiante	
+789	Patada de glúteo en polea baja inclinado sobre banco	Glúteos	Isquiotibiales	Polea	Extensión de cadera	Principiante	
+790	Patada de glúteo en cuadrupedia en polea baja	Glúteos	Core, Isquiotibiales	Polea	Extensión de cadera	Principiante	
+791	Patada de glúteo en máquina específica de pie (Glute Kickback)	Glúteos	Isquiotibiales	Máquina	Extensión de cadera	Principiante	
+792	Patada de glúteo en máquina en cuadrupedia	Glúteos	Isquiotibiales	Máquina	Extensión de cadera	Principiante	
+793	Patada de glúteo en máquina de prensa asistida (de pie)	Glúteos	Cuádriceps, Isquiotibiales	Máquina	Extensión de cadera	Intermedio	
+794	Patada de glúteo en máquina Smith (en cuadrupedia)	Glúteos	Isquiotibiales, Core	Máquina Smith	Extensión de cadera	Intermedio	
+795	Patada de glúteo (Donkey Kicks) con peso corporal	Glúteos	Core	Peso corporal	Extensión de cadera	Principiante	
+796	Patada de glúteo con mancuerna detrás de la rodilla	Glúteos	Isquiotibiales	Mancuernas	Extensión de cadera	Principiante	
+797	Patada de glúteo con banda elástica en cuadrupedia	Glúteos	Core	Bandas elásticas	Extensión de cadera	Principiante	
+798	Patada de glúteo con tobillera lastrada	Glúteos	Isquiotibiales	Tobilleras lastradas	Extensión de cadera	Principiante	
+799	Abducción de cadera en máquina sentada (espalda apoyada)	Glúteos	Glúteo medio, Glúteo menor	Máquina	Abducción de cadera	Principiante	abductores-en-maquina
+800	Abducción de cadera en máquina sentada (torso inclinado adelante)	Glúteos	Glúteo mayor, Glúteo medio	Máquina	Abducción de cadera	Principiante	
+801	Abducción de cadera en máquina de pie (sin sentarse)	Glúteos	Glúteo medio, Core	Máquina	Abducción de cadera	Intermedio	
+802	Abducción de cadera en polea baja de pie (lateral)	Glúteos	Glúteo medio, Tensor fascia lata	Polea	Abducción de cadera	Principiante	
+803	Abducción de cadera en polea baja tumbado de lado	Glúteos	Glúteo medio	Polea	Abducción de cadera	Intermedio	
+804	Abducción de cadera en máquina de pie específica	Glúteos	Glúteo medio	Máquina	Abducción de cadera	Principiante	
+805	Abducción de cadera tumbado de lado (Side Lying Leg Raise)	Glúteos	Glúteo medio	Peso corporal	Abducción de cadera	Principiante	
+806	Abducción de cadera tumbado de lado con tobillera lastrada	Glúteos	Glúteo medio	Tobilleras lastradas	Abducción de cadera	Principiante	
+807	Abducción de cadera tumbado de lado con banda elástica	Glúteos	Glúteo medio	Bandas elásticas	Abducción de cadera	Principiante	
+808	Almejas (Clamshells) con banda elástica	Glúteos	Glúteo medio, Rotadores externos	Bandas elásticas	Abducción de cadera	Principiante	
+809	Almejas (Clamshells) con mancuerna sobre el muslo	Glúteos	Glúteo medio	Mancuernas	Abducción de cadera	Principiante	
+810	Bocas de incendio (Fire Hydrants) con banda elástica	Glúteos	Glúteo medio, Core	Bandas elásticas	Abducción de cadera	Principiante	
+811	Bocas de incendio (Fire Hydrants) con tobillera lastrada	Glúteos	Glúteo medio, Core	Tobilleras lastradas	Abducción de cadera	Principiante	
+812	Caminata lateral con minibanda en tobillos (Monster Walk)	Glúteos	Glúteo medio, Cuádriceps	Bandas elásticas	Abducción de cadera	Principiante	caminata-lateral-con-banda
+813	Caminata diagonal con minibanda (X-Band Walk)	Glúteos	Glúteo medio, Core	Bandas elásticas	Abducción de cadera	Principiante	
+814	Abducción sentada en banco con banda elástica	Glúteos	Glúteo medio	Bandas elásticas	Abducción de cadera	Principiante	
+815	Plancha lateral con abducción de cadera (Star Plank)	Glúteos	Oblicuos, Glúteo medio	Peso corporal	Abducción de cadera	Avanzado	
+816	Peso muerto sumo con barra	Glúteos	Isquiotibiales, Aductores, Cuádriceps	Barra	Bisagra de cadera	Intermedio	peso-muerto-sumo
+817	Peso muerto sumo con déficit con barra	Glúteos	Isquiotibiales, Aductores, Cuádriceps	Barra	Bisagra de cadera	Avanzado	
+818	Peso muerto sumo con mancuerna	Glúteos	Aductores, Isquiotibiales	Mancuernas	Bisagra de cadera	Principiante	
+819	Peso muerto sumo con kettlebell	Glúteos	Aductores, Isquiotibiales	Kettlebell	Bisagra de cadera	Principiante	
+820	Peso muerto sumo en máquina Smith	Glúteos	Aductores, Isquiotibiales	Máquina Smith	Bisagra de cadera	Principiante	
+821	Sentadilla sumo con mancuerna (entre las piernas)	Glúteos	Aductores, Cuádriceps	Mancuernas	Dominante de rodilla	Principiante	
+822	Sentadilla sumo con barra trasera	Glúteos	Aductores, Cuádriceps	Barra	Dominante de rodilla	Intermedio	
+823	Sentadilla sumo con kettlebell sobre dos bancos (déficit)	Glúteos	Aductores, Cuádriceps	Kettlebell	Dominante de rodilla	Intermedio	
+824	Sentadilla sumo en máquina Smith	Glúteos	Aductores, Cuádriceps	Máquina Smith	Dominante de rodilla	Principiante	
+825	Sentadilla Búlgara inclinada hacia adelante con mancuernas (enfoque glúteo)	Glúteos	Cuádriceps, Isquiotibiales	Mancuernas	Unilateral de pierna	Intermedio	
+826	Sentadilla Búlgara inclinada en máquina Smith (enfoque glúteo)	Glúteos	Cuádriceps, Isquiotibiales	Máquina Smith	Unilateral de pierna	Intermedio	
+827	Zancada cruzada atrás (Curtsy Lunge) con mancuernas	Glúteos	Glúteo medio, Cuádriceps	Mancuernas	Unilateral de pierna	Intermedio	
+828	Zancada cruzada atrás (Curtsy Lunge) con barra	Glúteos	Glúteo medio, Cuádriceps	Barra	Unilateral de pierna	Intermedio	
+829	Zancada cruzada atrás en máquina Smith	Glúteos	Glúteo medio, Cuádriceps	Máquina Smith	Unilateral de pierna	Principiante	
+830	Zancadas largas caminando con mancuernas (enfoque glúteo)	Glúteos	Cuádriceps, Isquiotibiales	Mancuernas	Unilateral de pierna	Intermedio	
+831	Subidas al cajón alto (High Step-up) con mancuernas (enfoque glúteo)	Glúteos	Cuádriceps, Isquiotibiales	Mancuernas	Unilateral de pierna	Intermedio	
+832	Subidas al cajón en polea baja (Cable Step-up)	Glúteos	Cuádriceps, Core	Polea	Unilateral de pierna	Intermedio	
+833	Hiperextensiones en banco a 45° (espalda redondeada, enfoque glúteo)	Glúteos	Isquiotibiales	Peso corporal	Extensión de cadera	Principiante	
+834	Hiperextensiones en banco a 45° con mancuerna (enfoque glúteo)	Glúteos	Isquiotibiales	Mancuernas	Extensión de cadera	Intermedio	
+835	Hiperextensiones inversas en máquina (Reverse Hyperextension)	Glúteos	Lumbares, Isquiotibiales	Máquina	Extensión de cadera	Intermedio	
+836	Hiperextensiones inversas sobre banco plano (Reverse Hyper)	Glúteos	Isquiotibiales, Lumbares	Peso corporal	Extensión de cadera	Principiante	
+837	Hiperextensiones inversas sobre fitball	Glúteos	Isquiotibiales, Core	Fitball	Extensión de cadera	Principiante	
+838	Pull-through en polea baja con cuerda (enfoque glúteo)	Glúteos	Isquiotibiales, Lumbares	Polea	Bisagra de cadera	Principiante	
+839	Pull-through con banda elástica	Glúteos	Isquiotibiales	Bandas elásticas	Bisagra de cadera	Principiante	
+840	Empuje de cadera de rodillas (Kneeling Squat) con barra	Glúteos	Cuádriceps, Core	Barra	Extensión de cadera	Intermedio	
+841	Empuje de cadera de rodillas en máquina Smith	Glúteos	Cuádriceps, Core	Máquina Smith	Extensión de cadera	Principiante	
+842	Empuje de cadera de rodillas con banda elástica	Glúteos	Isquiotibiales	Bandas elásticas	Extensión de cadera	Principiante	
+843	Prensa de piernas a 45° unilateral (pie alto, enfoque glúteo)	Glúteos	Isquiotibiales, Cuádriceps	Máquina	Extensión de cadera	Intermedio	
+844	Prensa de piernas a 45° postura sumo (pies altos y abiertos)	Glúteos	Aductores, Isquiotibiales	Máquina	Extensión de cadera	Principiante	
+845	Sentadilla Hack inversa en máquina (enfoque glúteo)	Glúteos	Cuádriceps, Isquiotibiales	Máquina	Extensión de cadera	Principiante	
+846	Hip Airplane (avión de cadera) con apoyo	Glúteos	Glúteo medio, Rotadores de cadera	Peso corporal	Estabilidad de cadera	Intermedio	
+847	Elevación lateral de cadera en escalón (Hip Hike)	Glúteos	Glúteo medio	Peso corporal	Estabilidad de cadera	Principiante	
+848	Swing americano con kettlebell (sobre la cabeza)	Glúteos	Isquiotibiales, Hombros, Core	Kettlebell	Bisagra de cadera	Avanzado	
+849	Patada de glúteo con cuerda en polea baja (bajo la entrepierna)	Glúteos	Isquiotibiales	Polea	Extensión de cadera	Intermedio	
+850	Sentadilla con banda en rodillas (enfoque activación glútea)	Glúteos	Cuádriceps, Glúteo medio	Bandas elásticas	Dominante de rodilla	Principiante	
+851	Marcha en puente de glúteo (Glute Bridge March)	Glúteos	Isquiotibiales, Core	Peso corporal	Extensión de cadera	Principiante	
+852	Elevación de talones de pie en máquina específica (bilateral)	Gemelos	Sóleo	Máquina	Flexión plantar	Principiante	elevacion-de-gemelos-de-pie
+853	Elevación de talones de pie en máquina específica (unilateral)	Gemelos	Sóleo	Máquina	Flexión plantar	Intermedio	
+854	Elevación de talones de pie en máquina (puntas hacia afuera)	Gemelos	Cabeza medial del gastrocnemio	Máquina	Flexión plantar	Principiante	
+855	Elevación de talones de pie en máquina (puntas hacia adentro)	Gemelos	Cabeza lateral del gastrocnemio	Máquina	Flexión plantar	Principiante	
+856	Elevación de talones de pie en máquina Smith sobre escalón	Gemelos	Sóleo	Máquina Smith	Flexión plantar	Principiante	
+857	Elevación de talones de pie en máquina Smith unilateral	Gemelos	Sóleo	Máquina Smith	Flexión plantar	Intermedio	
+858	Elevación de talones de pie con barra libre	Gemelos	Sóleo, Core	Barra	Flexión plantar	Intermedio	
+859	Elevación de talones de pie con barra sobre escalón	Gemelos	Sóleo, Core	Barra	Flexión plantar	Intermedio	
+860	Elevación de talones de pie con mancuernas sobre escalón (bilateral)	Gemelos	Sóleo	Mancuernas	Flexión plantar	Principiante	
+861	Elevación de talones de pie a una pierna con mancuerna sobre escalón	Gemelos	Sóleo	Mancuernas	Flexión plantar	Intermedio	
+862	Elevación de talones de pie con peso corporal sobre escalón	Gemelos	Sóleo	Peso corporal	Flexión plantar	Principiante	
+863	Elevación de talones de pie a una pierna con peso corporal	Gemelos	Sóleo	Peso corporal	Flexión plantar	Principiante	
+864	Elevación de talones sentado en máquina específica (enfoque sóleo)	Gemelos	Gastrocnemio	Máquina	Flexión plantar	Principiante	elevacion-de-gemelos-sentado
+865	Elevación de talones sentado en máquina unilateral	Gemelos	Gastrocnemio	Máquina	Flexión plantar	Principiante	
+866	Elevación de talones sentado con barra sobre muslos	Gemelos	Gastrocnemio	Barra	Flexión plantar	Intermedio	
+867	Elevación de talones sentado en máquina Smith	Gemelos	Gastrocnemio	Máquina Smith	Flexión plantar	Principiante	
+868	Elevación de talones sentado con mancuernas sobre rodillas	Gemelos	Gastrocnemio	Mancuernas	Flexión plantar	Principiante	
+869	Elevación de talones sentado con mancuerna unilateral	Gemelos	Gastrocnemio	Mancuernas	Flexión plantar	Principiante	
+870	Elevación de talones sentado con discos sobre rodillas	Gemelos	Gastrocnemio	Disco	Flexión plantar	Principiante	
+871	Elevación de talones en prensa de piernas a 45° (bilateral)	Gemelos	Sóleo	Máquina	Flexión plantar	Principiante	
+872	Elevación de talones en prensa de piernas a 45° (unilateral)	Gemelos	Sóleo	Máquina	Flexión plantar	Intermedio	
+873	Elevación de talones en prensa horizontal (bilateral)	Gemelos	Sóleo	Máquina	Flexión plantar	Principiante	
+874	Elevación de talones en prensa horizontal (unilateral)	Gemelos	Sóleo	Máquina	Flexión plantar	Intermedio	
+875	Elevación de talones en máquina Hack (piernas estiradas)	Gemelos	Sóleo	Máquina	Flexión plantar	Principiante	
+876	Elevación de talones tipo burro en máquina (Donkey Calf Raise)	Gemelos	Sóleo	Máquina	Flexión plantar	Intermedio	
+877	Elevación de talones tipo burro en máquina Smith	Gemelos	Sóleo	Máquina Smith	Flexión plantar	Intermedio	
+878	Elevación de talones tipo burro con cinturón de lastre	Gemelos	Sóleo	Peso corporal	Flexión plantar	Intermedio	
+879	Elevación de talones en máquina de extensión de gemelos con piernas rectas	Gemelos	Sóleo	Máquina	Flexión plantar	Principiante	
+880	Elevación de talones con cinturón (Belt Squat Calf Raise)	Gemelos	Sóleo	Máquina	Flexión plantar	Principiante	
+881	Elevación de talones con kettlebell a una pierna	Gemelos	Sóleo	Kettlebell	Flexión plantar	Principiante	
+882	Elevación de talones en polea baja con cinturón	Gemelos	Sóleo	Polea	Flexión plantar	Intermedio	
+883	Elevación de talones con banda elástica sentado	Gemelos	Gastrocnemio	Bandas elásticas	Flexión plantar	Principiante	
+884	Elevación de talones con banda elástica de pie	Gemelos	Sóleo	Bandas elásticas	Flexión plantar	Principiante	
+885	Saltos de tobillo (Pogo Jumps) en el sitio	Gemelos	Tendón de Aquiles, Sóleo	Peso corporal	Pliometría	Intermedio	
+886	Saltar a la comba (enfoque gemelos)	Gemelos	Cardio, Sóleo	Comba	Pliometría	Principiante	
+887	Caminata de puntillas con mancuernas (Farmer Walk on Toes)	Gemelos	Sóleo, Trapecio, Antebrazos	Mancuernas	Flexión plantar	Intermedio	
+888	Elevación de tibiales contra la pared (Tibialis Raise)	Gemelos	Tibial anterior	Peso corporal	Dorsiflexión de tobillo	Principiante	
+889	Elevación de tibiales con barra de tibial (Tib Bar)	Gemelos	Tibial anterior	Barra especial	Dorsiflexión de tobillo	Principiante	
+890	Elevación de tibiales en polea baja con tobillera	Gemelos	Tibial anterior	Polea	Dorsiflexión de tobillo	Principiante	
+891	Elevación de talones isométrica en posición de sentadilla (enfoque sóleo)	Gemelos	Cuádriceps, Sóleo	Peso corporal	Flexión plantar	Intermedio	
+892	Crunch abdominal básico en el suelo	Core y Abdomen	Oblicuos	Peso corporal	Flexión espinal	Principiante	crunch
+893	Crunch abdominal con disco en el pecho	Core y Abdomen	Oblicuos	Disco	Flexión espinal	Principiante	
+894	Crunch abdominal con mancuerna	Core y Abdomen	Oblicuos	Mancuernas	Flexión espinal	Principiante	
+895	Crunch abdominal en banco declinado	Core y Abdomen	Flexores de cadera	Peso corporal	Flexión espinal	Intermedio	
+896	Crunch en banco declinado con disco	Core y Abdomen	Flexores de cadera	Disco	Flexión espinal	Intermedio	
+897	Crunch en banco declinado con giro (oblicuos)	Core y Abdomen	Oblicuos	Peso corporal	Rotación	Intermedio	
+898	Crunch sobre fitball (pelota suiza)	Core y Abdomen	Estabilizadores	Fitball	Flexión espinal	Principiante	
+899	Crunch sobre fitball con disco	Core y Abdomen	Oblicuos	Fitball	Flexión espinal	Intermedio	
+900	Crunch en polea alta de rodillas con cuerda (Cable Crunch)	Core y Abdomen	Oblicuos, Serrato	Polea	Flexión espinal	Principiante	crunch-en-polea
+901	Crunch en polea alta de pie con cuerda	Core y Abdomen	Oblicuos	Polea	Flexión espinal	Principiante	
+902	Crunch en polea alta de rodillas con giro (oblicuos)	Core y Abdomen	Oblicuos	Polea	Rotación	Intermedio	
+903	Crunch en máquina sentada (selectorizada)	Core y Abdomen	Oblicuos	Máquina	Flexión espinal	Principiante	
+904	Crunch en máquina de placas	Core y Abdomen	Oblicuos	Máquina	Flexión espinal	Principiante	
+905	Crunch inverso en el suelo (Reverse Crunch)	Core y Abdomen	Abdomen inferior, Flexores de cadera	Peso corporal	Flexión espinal	Principiante	
+906	Crunch inverso en banco inclinado	Core y Abdomen	Abdomen inferior	Peso corporal	Flexión espinal	Intermedio	
+907	Crunch bicicleta (Bicycle Crunch)	Core y Abdomen	Oblicuos, Flexores de cadera	Peso corporal	Rotación	Principiante	
+908	Sit-ups estándar (abdominales completos)	Core y Abdomen	Flexores de cadera	Peso corporal	Flexión espinal	Principiante	
+909	Sit-ups en banco GHD (GHD Sit-ups)	Core y Abdomen	Flexores de cadera, Cuádriceps	Máquina	Flexión espinal	Avanzado	
+910	Sit-ups tipo mariposa (Butterfly Sit-ups)	Core y Abdomen	Flexores de cadera	Peso corporal	Flexión espinal	Principiante	
+911	V-Ups (abdominales en V)	Core y Abdomen	Flexores de cadera	Peso corporal	Flexión espinal	Intermedio	
+912	V-Ups alternos a una pierna	Core y Abdomen	Oblicuos, Flexores de cadera	Peso corporal	Flexión espinal	Intermedio	
+913	Toe Touches (tocar puntas de pies tumbado)	Core y Abdomen	Recto abdominal superior	Peso corporal	Flexión espinal	Principiante	
+914	Elevación de piernas colgado en barra (piernas rectas)	Core y Abdomen	Flexores de cadera, Antebrazos	Peso corporal	Flexión de cadera	Avanzado	elevacion-de-piernas-colgado
+915	Elevación de piernas colgado hasta la barra (Toes to Bar)	Core y Abdomen	Dorsal ancho, Antebrazos	Peso corporal	Flexión espinal	Avanzado	
+916	Elevación de rodillas colgado en barra	Core y Abdomen	Flexores de cadera, Antebrazos	Peso corporal	Flexión de cadera	Intermedio	
+917	Elevación de rodillas colgado con giro (oblicuos)	Core y Abdomen	Oblicuos, Antebrazos	Peso corporal	Rotación	Intermedio	
+918	Elevación de piernas en paralelas / silla del capitán (piernas rectas)	Core y Abdomen	Flexores de cadera	Máquina	Flexión de cadera	Intermedio	
+919	Elevación de rodillas en paralelas / silla del capitán	Core y Abdomen	Flexores de cadera	Máquina	Flexión de cadera	Principiante	
+920	Elevación de piernas en paralelas con mancuerna entre los pies	Core y Abdomen	Flexores de cadera	Mancuernas	Flexión de cadera	Avanzado	
+921	Elevación de piernas tumbado en el suelo (Leg Raises)	Core y Abdomen	Flexores de cadera	Peso corporal	Flexión de cadera	Principiante	
+922	Elevación de piernas tumbado en banco plano	Core y Abdomen	Flexores de cadera	Peso corporal	Flexión de cadera	Intermedio	
+923	Dragon Flag (bandera del dragón) completo en banco	Core y Abdomen	Dorsal ancho, Glúteos, Flexores	Peso corporal	Anti-extensión	Avanzado	
+924	Dragon Flag negativo (excéntrico) o a una pierna	Core y Abdomen	Dorsal ancho, Core	Peso corporal	Anti-extensión	Avanzado	
+925	Limpiaparabrisas colgado en barra (Hanging Windshield Wipers)	Core y Abdomen	Oblicuos, Antebrazos	Peso corporal	Rotación	Avanzado	
+926	Limpiaparabrisas en el suelo (Floor Windshield Wipers)	Core y Abdomen	Oblicuos	Peso corporal	Rotación	Intermedio	
+927	Plancha frontal sobre antebrazos (Plank)	Core y Abdomen	Hombros, Glúteos, Transverso	Peso corporal	Anti-extensión	Principiante	plancha
+928	Plancha frontal con disco en la espalda	Core y Abdomen	Hombros, Glúteos	Disco	Anti-extensión	Intermedio	
+929	Plancha RKC (máxima tensión)	Core y Abdomen	Glúteos, Dorsal ancho, Cuádriceps	Peso corporal	Anti-extensión	Intermedio	
+930	Plancha frontal con desplazamiento (Body Saw)	Core y Abdomen	Hombros, Serrato anterior	Peso corporal	Anti-extensión	Intermedio	
+931	Plancha frontal tocando hombros (Shoulder Taps)	Core y Abdomen	Hombros, Oblicuos	Peso corporal	Anti-rotación	Principiante	
+932	Plancha frontal con arrastre de mancuerna o kettlebell (Plank Pull-Through)	Core y Abdomen	Oblicuos, Hombros	Kettlebell	Anti-rotación	Intermedio	
+933	Plancha frontal sobre fitball (Stir the Pot)	Core y Abdomen	Hombros, Serrato, Transverso	Fitball	Anti-extensión	Intermedio	
+934	Plancha frontal en suspensión (TRX)	Core y Abdomen	Hombros, Transverso	Anillas / TRX	Anti-extensión	Intermedio	
+935	Plancha lateral sobre antebrazo (Side Plank)	Core y Abdomen	Oblicuos, Glúteo medio, Hombros	Peso corporal	Anti-flexión lateral	Principiante	plancha-lateral
+936	Plancha lateral con elevación de cadera (Hip Dips)	Core y Abdomen	Oblicuos, Glúteo medio	Peso corporal	Flexión lateral	Principiante	
+937	Plancha lateral con rotación (Thread the Needle)	Core y Abdomen	Oblicuos, Hombros	Peso corporal	Rotación	Intermedio	
+938	Plancha Copenhague (Copenhagen Plank)	Core y Abdomen	Aductores, Oblicuos	Peso corporal	Anti-flexión lateral	Avanzado	
+939	Rueda abdominal de rodillas (Ab Wheel Rollout)	Core y Abdomen	Dorsal ancho, Hombros, Tríceps	Rueda abdominal	Anti-extensión	Intermedio	rueda-abdominal
+940	Rueda abdominal de pie (Standing Ab Wheel)	Core y Abdomen	Dorsal ancho, Hombros, Core completo	Rueda abdominal	Anti-extensión	Avanzado	
+941	Rollout con barra olímpica de rodillas	Core y Abdomen	Dorsal ancho, Hombros	Barra	Anti-extensión	Intermedio	
+942	Rollout sobre fitball (Ball Rollout)	Core y Abdomen	Dorsal ancho, Hombros	Fitball	Anti-extensión	Principiante	
+943	Fallout en suspensión (TRX / Anillas)	Core y Abdomen	Dorsal ancho, Hombros	Anillas / TRX	Anti-extensión	Intermedio	
+944	Pike en suspensión (TRX Pike)	Core y Abdomen	Hombros, Flexores de cadera	Anillas / TRX	Flexión de cadera	Avanzado	
+945	Encogimientos de rodillas en suspensión (TRX Knee Tucks)	Core y Abdomen	Flexores de cadera, Hombros	Anillas / TRX	Flexión de cadera	Intermedio	
+946	Press Pallof de pie en polea (isométrico/dinámico)	Core y Abdomen	Oblicuos, Transverso, Glúteos	Polea	Anti-rotación	Principiante	press-pallof
+947	Press Pallof de rodillas en polea	Core y Abdomen	Oblicuos, Transverso	Polea	Anti-rotación	Principiante	
+948	Press Pallof en posición de zancada (Split Stance)	Core y Abdomen	Oblicuos, Glúteos	Polea	Anti-rotación	Intermedio	
+949	Press Pallof con elevación sobre la cabeza en polea	Core y Abdomen	Oblicuos, Hombros	Polea	Anti-rotación	Intermedio	
+950	Press Pallof con banda elástica	Core y Abdomen	Oblicuos, Transverso	Bandas elásticas	Anti-rotación	Principiante	
+951	Leñador en polea de arriba a abajo (High-to-Low Woodchopper)	Core y Abdomen	Oblicuos, Hombros, Glúteos	Polea	Rotación	Principiante	
+952	Leñador en polea de abajo a arriba (Low-to-High Woodchopper)	Core y Abdomen	Oblicuos, Hombros	Polea	Rotación	Principiante	
+953	Leñador horizontal en polea media (Cable Rotation)	Core y Abdomen	Oblicuos, Core	Polea	Rotación	Principiante	
+954	Leñador en polea de rodillas	Core y Abdomen	Oblicuos	Polea	Rotación	Intermedio	
+955	Leñador con mancuerna o balón medicinal	Core y Abdomen	Oblicuos, Hombros	Balón medicinal	Rotación	Principiante	
+956	Giros rusos (Russian Twists) con disco	Core y Abdomen	Oblicuos, Flexores de cadera	Disco	Rotación	Principiante	
+957	Giros rusos con balón medicinal	Core y Abdomen	Oblicuos	Balón medicinal	Rotación	Principiante	
+958	Giros rusos con kettlebell	Core y Abdomen	Oblicuos	Kettlebell	Rotación	Intermedio	
+959	Giros rusos con peso corporal	Core y Abdomen	Oblicuos	Peso corporal	Rotación	Principiante	giro-ruso
+960	Rotación de torso en máquina sentada (Torso Rotation)	Core y Abdomen	Oblicuos	Máquina	Rotación	Principiante	
+961	Giros Landmine (Landmine 180s / Full Contact Twist)	Core y Abdomen	Oblicuos, Hombros, Glúteos	Barra	Rotación	Intermedio	
+962	Flexión lateral de tronco con mancuerna (Side Bend)	Core y Abdomen	Oblicuos, Cuadrado lumbar	Mancuernas	Flexión lateral	Principiante	
+963	Flexión lateral de tronco en polea baja	Core y Abdomen	Oblicuos, Cuadrado lumbar	Polea	Flexión lateral	Principiante	
+964	Flexión lateral de tronco en banco de hiperextensiones (45°)	Core y Abdomen	Oblicuos, Glúteo medio	Peso corporal	Flexión lateral	Intermedio	
+965	Flexión lateral en banco de hiperextensiones con disco	Core y Abdomen	Oblicuos, Cuadrado lumbar	Disco	Flexión lateral	Intermedio	
+966	Flexión lateral con kettlebell	Core y Abdomen	Oblicuos, Cuadrado lumbar	Kettlebell	Flexión lateral	Principiante	
+967	Dead Bug (bicho muerto) con peso corporal	Core y Abdomen	Transverso, Flexores de cadera	Peso corporal	Anti-extensión	Principiante	
+968	Dead Bug con banda elástica o mancuerna	Core y Abdomen	Transverso, Hombros	Mancuernas	Anti-extensión	Intermedio	
+969	Dead Bug presionando fitball	Core y Abdomen	Transverso, Aductores	Fitball	Anti-extensión	Principiante	
+970	Bird Dog (perro-pájaro) en cuadrupedia	Core y Abdomen	Lumbares, Glúteos, Hombros	Peso corporal	Estabilidad de core	Principiante	
+971	Bird Dog sobre banco plano	Core y Abdomen	Lumbares, Glúteos	Peso corporal	Estabilidad de core	Intermedio	
+972	Hollow Body Hold (posición de barco/plátano)	Core y Abdomen	Transverso, Flexores de cadera	Peso corporal	Anti-extensión	Intermedio	
+973	Hollow Body Rocks (balanceo en Hollow)	Core y Abdomen	Transverso, Flexores de cadera	Peso corporal	Anti-extensión	Intermedio	
+974	L-Sit en paralelas o suelo	Core y Abdomen	Flexores de cadera, Tríceps, Hombros	Peso corporal	Isométrico de core	Avanzado	
+975	L-Sit colgado en barra	Core y Abdomen	Flexores de cadera, Antebrazos	Peso corporal	Isométrico de core	Avanzado	
+976	Tijeras verticales (Flutter Kicks)	Core y Abdomen	Abdomen inferior, Flexores de cadera	Peso corporal	Anti-extensión	Principiante	
+977	Tijeras horizontales (Scissor Kicks)	Core y Abdomen	Abdomen inferior, Aductores	Peso corporal	Anti-extensión	Principiante	
+978	Escaladores (Mountain Climbers)	Core y Abdomen	Flexores de cadera, Hombros	Peso corporal	Flexión de cadera	Principiante	
+979	Escaladores cruzados (Cross-body Mountain Climbers)	Core y Abdomen	Oblicuos, Hombros	Peso corporal	Rotación	Principiante	
+980	Paseo de maleta unilateral (Suitcase Carry) con mancuerna	Core y Abdomen	Oblicuos, Trapecio, Antebrazos	Mancuernas	Anti-flexión lateral	Principiante	
+981	Paseo de maleta unilateral con kettlebell	Core y Abdomen	Oblicuos, Trapecio, Antebrazos	Kettlebell	Anti-flexión lateral	Principiante	
+982	Paseo sobre la cabeza (Overhead Carry) con kettlebell	Core y Abdomen	Hombros, Oblicuos, Transverso	Kettlebell	Estabilidad de core	Intermedio	
+983	Levantamiento turco (Turkish Get-Up) con kettlebell	Core y Abdomen	Hombros, Glúteos, Core completo	Kettlebell	Estabilidad de core	Avanzado	
+984	Lanzamiento de balón medicinal al suelo (Medicine Ball Slam)	Core y Abdomen	Dorsal ancho, Hombros, Core	Balón medicinal	Potencia / Flexión	Principiante	
+985	Lanzamiento rotacional de balón medicinal contra pared	Core y Abdomen	Oblicuos, Glúteos, Hombros	Balón medicinal	Potencia / Rotación	Intermedio	
+986	Vacío abdominal (Stomach Vacuum)	Core y Abdomen	Transverso abdominal	Peso corporal	Estabilidad de core	Principiante	
+987	Remo con barra agarre ancho (enfoque espalda alta)	Espalda	Deltoides posterior, Romboides, Trapecio medio	Barra	Tirón horizontal	Intermedio	
+988	Remo con mancuerna en postura de trípode (sin banco)	Espalda	Core, Lumbares, Bíceps	Mancuernas	Tirón horizontal	Intermedio	
+989	Jalón al pecho en polea alta con agarre estrecho prono	Espalda	Bíceps, Dorsal ancho	Polea	Tirón vertical	Principiante	
+990	Jalón al pecho en polea alta inclinado hacia atrás	Espalda	Romboides, Trapecio medio, Bíceps	Polea	Tirón vertical	Intermedio	
+991	Jalón al pecho con dos manerales individuales (independientes)	Espalda	Bíceps, Dorsal ancho	Polea	Tirón vertical	Intermedio	
+992	Remo en polea media de pie (bilateral)	Espalda	Romboides, Core, Bíceps	Polea	Tirón horizontal	Principiante	
+993	Remo en polea media de pie (unilateral con rotación)	Espalda	Oblicuos, Core, Dorsal ancho	Polea	Tirón horizontal	Intermedio	
+994	Remo en máquina de cable doble (cruzado sentado)	Espalda	Dorsal ancho, Romboides	Polea	Tirón horizontal	Intermedio	
+995	Remo alto con cuerda en polea alta (enfoque espalda alta)	Espalda	Trapecio medio, Deltoides posterior	Polea	Tirón horizontal	Principiante	
+996	Remo con banda elástica de pie inclinado	Espalda	Bíceps, Romboides	Bandas elásticas	Tirón horizontal	Principiante	
+997	Jalón al pecho de rodillas con banda elástica anclada arriba	Espalda	Bíceps, Dorsal ancho	Bandas elásticas	Tirón vertical	Principiante	
+998	Peso muerto desde bloques (Block Pull)	Espalda	Glúteos, Isquiotibiales, Trapecio	Barra	Bisagra de cadera	Intermedio	
+999	Tirón de cargada (Clean Pull) con barra	Espalda	Trapecio, Glúteos, Isquiotibiales	Barra	Tirón explosivo	Avanzado	
+1000	Tirón de arrancada (Snatch Pull) con barra	Espalda	Trapecio, Espalda alta, Glúteos	Barra	Tirón explosivo	Avanzado	
